@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f8f9ff",
+                        "on-primary-fixed": "#001c39",
+                        "surface-dim": "#d8dae1",
+                        "secondary-fixed": "#ebddff",
+                        "primary-container": "#2976c7",
+                        "on-primary-container": "#fdfcff",
+                        "surface-container": "#ecedf5",
+                        "secondary-container": "#a97efd",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f8f9ff",
+                        "on-tertiary-container": "#fbfdff",
+                        "primary-fixed": "#d4e3ff",
+                        "outline-variant": "#c1c7d3",
+                        "surface-container-highest": "#e1e2e9",
+                        "primary": "#005da7",
+                        "on-secondary-container": "#3d0088",
+                        "outline": "#717783",
+                        "inverse-on-surface": "#eff0f8",
+                        "secondary-fixed-dim": "#d3bbff",
+                        "on-tertiary-fixed": "#001f29",
+                        "on-secondary-fixed": "#250059",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e6e8ef",
+                        "background": "#f8f9ff",
+                        "surface-tint": "#0060ac",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#414751",
+                        "tertiary-container": "#4a7b8f",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#2e3036",
+                        "tertiary-fixed-dim": "#9ccee4",
+                        "secondary": "#6f43c0",
+                        "primary-fixed-dim": "#a4c9ff",
+                        "on-surface": "#191c21",
+                        "on-secondary-fixed-variant": "#5727a6",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f2f3fb",
+                        "on-tertiary-fixed-variant": "#154d5f",
+                        "on-primary-fixed-variant": "#004883",
+                        "tertiary": "#2f6276",
+                        "surface-variant": "#e1e2e9",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#bbe9ff",
+                        "inverse-primary": "#a4c9ff",
+                        "on-background": "#191c21"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+        }
+        .hero-clip {
+            border-radius: 0 0 3rem 0;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+<div class="flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="flex items-center gap-3">
+  
+  <!-- 🖼️ Your Logo Image -->
+  <img 
+    src="logo.png" 
+    alt="Auralis Logo" 
+    class="h-10 w-10 object-contain rounded-lg"
+  />
+
+  <!-- Brand Name -->
+  <span class="text-2xl font-bold tracking-tighter text-blue-900 dark:text-blue-100 font-headline">
+    Auralis
+  </span>
+
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[10px] uppercase tracking-widest" href="tourism.html">Destinations</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[10px] uppercase tracking-widest" href="services.html">Services</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[10px] uppercase tracking-widest" href="hidden_gems.html">Hidden Gems</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[10px] uppercase tracking-widest" href="Reviews.html">Reviews</a>
+<a class="text-blue-700 font-bold border-b-2 border-blue-600 font-label text-[10px] uppercase tracking-widest" href="food.html">Food</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[10px] uppercase tracking-widest" href="maps.html">Map</a>
+</nav>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">search</span>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-xl font-semibold text-sm active:scale-95 duration-150 shadow-md">
+                    Plan My Trip
+                </button>
+</div>
+</div>
+</header>
+<main class="pt-24">
+<!-- Hero Immersion -->
+<section class="px-8 mb-20">
+<div class="relative w-full h-[716px] flex items-center overflow-hidden rounded-xl bg-surface-container">
+<div class="absolute inset-0 z-0">
+<img alt="Gourmet Plating" class="w-full h-full object-cover opacity-90" data-alt="Cinematic shot of artisan gourmet dish with vibrant vegetables and seared protein on a dark ceramic plate with soft natural side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKJfGy3UllPpT047Ndgm0v-f0czD5PgNIwrIJEbe4JDyfnpxbC-bQvkQ24yPftSHkKOKLH47QDhAwkyokQvcleD1eEnksEQBlXT8RG7-T6YKrf_sNd36-7pJWbfkFLwOblIX7Iz8FUkSa4OgUt6Al2E453iOUM-6DdBnElNUAPQtNRx-uF_a4WmBOlGvfnNOJAIwBxv7gC2iCOCH9C4PTPcgNaMnxiywv8f5ZwrwEz1-ET5OPhlrNbRhsKSsI0tfsNDBgEVdRi_Bs"/>
+<div class="absolute inset-0 bg-gradient-to-r from-on-primary-fixed/60 to-transparent"></div>
+</div>
+<div class="relative z-10 px-12 max-w-4xl">
+<span class="font-label text-xs tracking-widest text-primary-fixed mb-4 block uppercase">The Culinary Odyssey</span>
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold text-on-primary-container leading-tight tracking-tighter mb-6">
+                        Savor the <br/><span class="text-secondary-fixed">Global Palate</span>
+</h1>
+<p class="text-primary-fixed/80 text-xl max-w-xl font-light leading-relaxed">
+                        From neon-lit night markets to the hushed elegance of Michelin-starred sanctuaries, embark on a journey where every bite tells a story of heritage and innovation.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Top Street Food: Bento Grid Style -->
+<section class="px-8 mb-32">
+<div class="flex items-end justify-between mb-12">
+<div>
+<span class="font-label text-xs tracking-widest text-primary mb-2 block uppercase">Urban Flavors</span>
+<h2 class="font-headline text-4xl font-bold text-on-surface tracking-tight">Top Street Food</h2>
+</div>
+<p class="text-outline max-w-xs text-sm">Authentic, raw, and pulse-quickening. The real soul of a city is found in its paper plates.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 h-[800px]">
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-lg">
+<img alt="Tokyo Yakitori" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Vibrant close-up of sizzling yakitori skewers at a Tokyo street stall with neon lights blurred in the background and rising steam" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH_GlLDIm_3Kt1jnEKmEGg2dujtzmqsHJ_nGdvsf9ICJW3bHrVyGhpo7ALC695dieJBD8jG_5b26YORntv3LQvuM2lfMdB5z4y1B8NmUaGcvCin-OwB8aMRJiGL6KL-w7iaC9-nQXCvA5Sauf08xYKIWny7wcoze-miABnKBfmHvVoEzaiRsF3Ne1XMOroFWlzEZHLqZePZmZbeFZPVXLxKqPyOyEDOEYFyr0I1g3MPdYyzn_ngpGPtJhVozOgtSZ8-YK1lVn5Rps"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-8 left-8 text-white">
+<span class="bg-secondary px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest mb-3 inline-block">Must Try</span>
+<h3 class="text-3xl font-bold font-headline">Tokyo Nights: Yakitori</h3>
+<p class="text-white/70 mt-2 font-light">The smoky aroma of Shinjuku's Memory Lane.</p>
+</div>
+</div>
+<div class="md:col-span-2 relative group overflow-hidden rounded-lg">
+<img alt="Mexico City Tacos" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Three authentic street tacos with fresh cilantro, onions, and bright salsa on a colorful ceramic plate under bright afternoon sun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf4D15tXJT2-bW_thPrVn3TzlUAjbpTSS2AA1Zyqoy6XATmK7JcS-vw_mnXs9y4vhSVbva0j3foaKnwP7NTKJr-67XXo0q1YRuIL3-7aK8FkfYU1YMk4fRkPWAFg_qJ2_OXf0T3N5xniXd9YnxmVpK_ltdJa0JW6RN7mxfpkAegusXsGo_YcLy7RJxB-ZTd1qfU9I9BFszGuCg2YKOjf1fqpaMOh3CADwBoqWcD7byoA5t5P3S7jAXWsFHeymbopGZ8dFEr40IjhY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-2xl font-bold font-headline">CDMX Al Pastor</h3>
+<p class="text-white/70 text-sm">The perfect balance of pineapple and spice.</p>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-lg">
+<img alt="Bangkok Pad Thai" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Traditional Pad Thai served in a wok with fresh sprouts, crushed peanuts, and lime wedges in a bustling Bangkok market" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEoM1wJZLpShSzLPP0i3SJxKHZaw1FLK-CJtII6huUtYaOZHIOIOquLpyr0IWVVsPKqc6nr4xKMSEUpKEs0fkJ89aBEWrIKRYBV193p_HgjvYiTbojbK3iK_Wk1uS7da9agTOtMl_8NbDyeheg6pNy-jWbqw4GAnhNCPQ8nBJtv18tFQq6wUUa4czEQOF1T-m0ywW4H3K3s023ZVPLTiYCTZYoWE6mI48r34xpHg61D9AzS7ArYgTER2AFQck1tAYZCgoH0BhlgG8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-xl font-bold font-headline">Bangkok Wok</h3>
+</div>
+</div>
+<div class="relative group overflow-hidden rounded-lg">
+<img alt="Istanbul Kebab" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of a succulent lamb kebab being sliced at a street stall in Istanbul with traditional spices visible" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDF0_Fy4dcs4XCXsPHV7I4yeU3KIYCZ1ir8XhaKlVjR-PuEUOGJYlf0egoJIkXBH2zkh5DdNfg10zn2KhtN_li_PmccTNzkI_6FRLCC-8txvVZ9Hym8hqmwxYXQx9WeM2qsd33_HN8UBEXbjb_9nllMMOCSHeuRV1UQkkkSbmVsE3jhjBO9m5-A6E3mNak9S4DS68ysuy4zMYqCc_3QngYhGJ4OJqkWajLH6DX0Na5F-MKl8Y9Cob0W9RMrzlDfuHW4KH8aUmfWe1k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<h3 class="text-xl font-bold font-headline">Istanbul Spice</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- Local Market Tours: Culinary Map -->
+<section class="bg-surface-container py-32 px-8 rounded-t-[3rem] relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<img alt="Topographic Map Overlay" class="w-full h-full object-cover" data-alt="Abstract topographic map lines with soft curves on a light background representing geography and exploration" data-location="Global" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjZrTWioo5tCPl9ui6g9gTOvu1EEVbX1aiiNfNi0wK9ieQQFAJOGfM4GYxFVxDbOnJ4jE7-S6T49a3BUfE4p7MIFuHuOZOMDa-kLGafjrW8mtChRDB3zYWV2bq8e3SZDJc_vxAaGXGvInaSQeIf6M7nK3wCSV_6PD7uBhEu5w0ZlglVGVjLmfeC7r_nyc3XPG7ODx5AJ7g89NjJwf881cwDLJRx5aNyEgsqb05YQQ8dvd7R1XDqDQgLGvGNJdbaHvmSDbMRDkbqG4"/>
+</div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<span class="font-label text-xs tracking-widest text-primary mb-4 block uppercase">Experiential Travel</span>
+<h2 class="font-headline text-5xl font-extrabold text-on-surface mb-8 leading-tight">Local Market <br/>Immersions</h2>
+<p class="text-on-surface-variant text-lg mb-12 leading-relaxed">
+                        The true heartbeat of a culture is its marketplace. We've curated a series of guided sensory journeys that take you beyond the stalls and into the kitchens of the masters.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-6 p-6 bg-surface-container-lowest rounded-2xl shadow-sm hover:shadow-md transition-all group">
+<div class="w-16 h-16 rounded-xl bg-primary-fixed flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-on-primary">storefront</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-1">Tsukiji Outer Market, Tokyo</h4>
+<p class="text-outline text-sm">Sunrise seafood tastings and knife-making workshops.</p>
+</div>
+</div>
+<div class="flex gap-6 p-6 bg-surface-container-lowest rounded-2xl shadow-sm hover:shadow-md transition-all group">
+<div class="w-16 h-16 rounded-xl bg-secondary-fixed flex items-center justify-center flex-shrink-0 group-hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-on-secondary-fixed-variant group-hover:text-on-secondary">bakery_dining</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-1">Borough Market, London</h4>
+<p class="text-outline text-sm">Artisanal cheeses, heritage grains, and local ciders.</p>
+</div>
+</div>
+<div class="flex gap-6 p-6 bg-surface-container-lowest rounded-2xl shadow-sm hover:shadow-md transition-all group">
+<div class="w-16 h-16 rounded-xl bg-tertiary-fixed flex items-center justify-center flex-shrink-0 group-hover:bg-tertiary transition-colors">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant group-hover:text-on-tertiary">egg_alt</span>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-1">La Boqueria, Barcelona</h4>
+<p class="text-outline text-sm">Saffron-infused histories and the art of Jamón.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="relative h-[600px] bg-surface-container-highest rounded-xl overflow-hidden shadow-2xl">
+<img alt="Fruit Market" class="w-full h-full object-cover" data-alt="Abundance of fresh colorful fruits and vegetables arranged beautifully at a European market stall with soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdA-RUzhuzcXpWsf1KPepQ_4Wis0X_a3WwSO_g0VaAdT1thD7sf0lBmTGOIVnFCWR2dlSZ47Em9M7NwF1lYyjCgIW8iX4OaDJgjnPL-n8MKiNIbP2OkYXNr_-cvN3xt-b33nAMOiW52GkE7ENJIVEovnr7LL5LZ55TrkT9X25XQqPfXOoWU_KDFNPAwUD-4OZqsKAryrSvIk-RLe3Kx6FvK3eX14DF9JHAr9DWVd0504Vc7pHp7nRMKSWL9JawrbF80Jcz4gMg-NI"/>
+<div class="absolute top-12 left-12 bg-white/90 backdrop-blur-md p-6 rounded-2xl max-w-[240px] shadow-lg">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label text-[10px] tracking-widest font-bold uppercase">Now Featuring</span>
+</div>
+<h5 class="font-headline font-bold text-lg mb-2">Marrakech Spice Souk</h5>
+<p class="text-xs text-outline leading-normal">Lost in the labyrinth of cinnamon, cumin, and ancient traditions.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Fine Dining Experiences: Recipe/Experience Cards -->
+<section class="py-32 px-8">
+<div class="text-center mb-20">
+<span class="font-label text-xs tracking-widest text-primary mb-4 block uppercase">The Pinnacle</span>
+<h2 class="font-headline text-5xl font-extrabold text-on-surface tracking-tight">Fine Dining Masterpieces</h2>
+<div class="w-24 h-1 bg-secondary mx-auto mt-6 rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto">
+<!-- Experience 1 -->
+<div class="group">
+<div class="relative h-96 mb-8 overflow-hidden rounded-xl">
+<img alt="Fine Dining Paris" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Interior of a luxury Parisian restaurant with white tablecloths, crystal glassware, and elegant architectural details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGbIWS7YnUbLyj1SQRRpCX3g9sDIu_tcFXI5qNibRPzsWKvDZcx4Fx5X3Uw7Jbvc5rbA8nP7ObPBHbTiiY8SVhc8IWd4wnxo5z-L1XAT_QMnNNl-jokHLYN11-gSIcWZIZ5whVyWGOOO3Q6W2nDRc2bRxj-k3F392YhDrnGg2kDYjAFA-SlnTqiP_7a4EZnjX1zI520ss_ofETy6vJa4TTFnEkZr1LMlZ7mPmHTM68RLZcwDdJVhKNOcqlEu48smum9VUelRqitNE"/>
+<div class="absolute top-6 left-6 flex flex-col gap-2">
+<span class="bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-primary uppercase">3 Michelin Stars</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">The Parisian Atelier</h3>
+<p class="text-on-surface-variant font-light mb-6">A symphony of modern French technique and seasonal purity overlooking the Seine.</p>
+<div class="flex items-center justify-between pt-6 border-t border-surface-container">
+<span class="text-xs font-label tracking-widest uppercase text-outline">Paris, France</span>
+<a class="text-primary font-bold flex items-center gap-2 text-sm" href="#">
+                            Discover <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Experience 2 -->
+<div class="group">
+<div class="relative h-96 mb-8 overflow-hidden rounded-xl">
+<img alt="Modern Nordic" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Minimalist plated dish featuring fermented vegetables and Nordic herbs in a bright airy Scandi-style dining room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyivOApCBZjKYOw-K54zr48taaYj4gc-WSOgQoeXOruPx5jY5qArKApNhUk3ALGUL9r9o--jWZhve5alymz_wfu5Jy7VIX6-87CrZw02GzFsC4Wpdt90yG97hY3VMHt_wY-TjzmKVVt8ZQic3iYBptLxTt1DuHCEP0jadVYHLOqGU36qZza9Lf0eGkgn8l-J2Cea5wwSGOrbvpF1N6qG5KxAG0lRpnBRTQW16o-IsWA53xWG8ItarU64VuxAfpzZp8Iv5OkH2sACQ"/>
+<div class="absolute top-6 left-6 flex flex-col gap-2">
+<span class="bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-primary uppercase">Farm to Table</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">Nordic Roots</h3>
+<p class="text-on-surface-variant font-light mb-6">Exploring the wild landscapes of Scandinavia through fermentation and foraged ingredients.</p>
+<div class="flex items-center justify-between pt-6 border-t border-surface-container">
+<span class="text-xs font-label tracking-widest uppercase text-outline">Copenhagen, Denmark</span>
+<a class="text-primary font-bold flex items-center gap-2 text-sm" href="#">
+                            Discover <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Experience 3 -->
+<div class="group">
+<div class="relative h-96 mb-8 overflow-hidden rounded-xl">
+<img alt="Zen Sushi" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of a piece of expertly prepared nigiri sushi being placed on a black lacquer plate by a chef" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAq8SLxBKSPDPEWB61ZmFyo1q9KB07jyBqQf7xbfj9Bj6bp43xjUznpOxHTa6yKQ5m-ajH5T6XLZ0Nzsua9uIagaxFyvIKgQEU9Ivo97fV7XCDfr769F3HBlPY-WlTd8-jeqIFox8x2oWaOK6t1CZZ0ouhjWRLVVJ0KUq_dIQMU-qhHtVmNZHFhf7NbcHI4YwKxmQC2ac501dLEZ3V31w5cq7DEt5E2P9-rG4IGfDZ-uicrmj-xJNeDp8J6lK-ML8LCCxlO6kVsvl8"/>
+<div class="absolute top-6 left-6 flex flex-col gap-2">
+<span class="bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold text-primary uppercase">Omakase</span>
+</div>
+</div>
+<h3 class="font-headline text-2xl font-bold mb-3 group-hover:text-primary transition-colors">Zen Omakase</h3>
+<p class="text-on-surface-variant font-light mb-6">A meditative 20-course journey led by Master Hiroshi in the heart of Ginza.</p>
+<div class="flex items-center justify-between pt-6 border-t border-surface-container">
+<span class="text-xs font-label tracking-widest uppercase text-outline">Tokyo, Japan</span>
+<a class="text-primary font-bold flex items-center gap-2 text-sm" href="#">
+                            Discover <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Culinary Timeline / Seasonality -->
+<section class="bg-primary text-on-primary py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16">
+<h2 class="font-headline text-4xl font-extrabold mb-4">A Year in Flavor</h2>
+<p class="text-primary-fixed/70">Plan your trip around the world's most iconic food harvest festivals.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-8">
+<div class="flex-1 p-8 bg-primary-container rounded-3xl border border-white/10">
+<span class="text-5xl font-black opacity-20 mb-4 block">01</span>
+<h4 class="text-xl font-bold mb-2">Spring: Sakura Matsuri</h4>
+<p class="text-on-primary-container/80 text-sm">Kyoto, Japan. Delicate cherry blossom sweets and fresh bamboo shoots.</p>
+</div>
+<div class="flex-1 p-8 bg-primary-container rounded-3xl border border-white/10 mt-12 md:mt-24">
+<span class="text-5xl font-black opacity-20 mb-4 block">02</span>
+<h4 class="text-xl font-bold mb-2">Summer: Provence Harvest</h4>
+<p class="text-on-primary-container/80 text-sm">Provence, France. Truffle hunting and the scent of wild lavender honey.</p>
+</div>
+<div class="flex-1 p-8 bg-primary-container rounded-3xl border border-white/10">
+<span class="text-5xl font-black opacity-20 mb-4 block">03</span>
+<h4 class="text-xl font-bold mb-2">Autumn: Alba White Truffle</h4>
+<p class="text-on-primary-container/80 text-sm">Piedmont, Italy. The world's most prestigious culinary treasure hunt.</p>
+</div>
+<div class="flex-1 p-8 bg-primary-container rounded-3xl border border-white/10 mt-12 md:mt-24">
+<span class="text-5xl font-black opacity-20 mb-4 block">04</span>
+<h4 class="text-xl font-bold mb-2">Winter: Lunar New Year</h4>
+<p class="text-on-primary-container/80 text-sm">Shanghai, China. Traditional dumplings and family feasts of prosperity.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-slate-50">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8">
+<div class="flex flex-col gap-4">
+<div class="text-xl font-bold text-blue-900">Voyager</div>
+<p class="text-slate-500 max-w-xs text-sm">Elevating the art of global exploration through curated experiences and culinary wonder.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 hover:underline decoration-blue-500/30 text-sm transition-all ease-in-out" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:underline decoration-blue-500/30 text-sm transition-all ease-in-out" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:underline decoration-blue-500/30 text-sm transition-all ease-in-out" href="#">Travel Insurance</a>
+<a class="text-slate-500 hover:underline decoration-blue-500/30 text-sm transition-all ease-in-out" href="#">Contact Us</a>
+<a class="text-slate-500 hover:underline decoration-blue-500/30 text-sm transition-all ease-in-out" href="#">Partner Program</a>
+</div>
+<div class="text-slate-500 text-xs font-medium">
+                © 2024 The Ethereal Voyager. Beyond the Horizon.
+            </div>
+</div>
+</footer>
+<!-- FAB for interaction context (Book a Food Tour) -->
+<div class="fixed bottom-8 right-8 z-40 md:hidden">
+<button class="w-14 h-14 bg-secondary rounded-full shadow-2xl flex items-center justify-center text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</button>
+</div>
+</body></html>

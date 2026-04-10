@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Auralis | Explore the World</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container": "#ecedf5",
+                        "outline-variant": "#c1c7d3",
+                        "surface-container-low": "#f2f3fb",
+                        "tertiary": "#2f6276",
+                        "inverse-primary": "#a4c9ff",
+                        "on-tertiary-fixed": "#001f29",
+                        "on-secondary-fixed-variant": "#5727a6",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#fdfcff",
+                        "surface-bright": "#f8f9ff",
+                        "inverse-surface": "#2e3036",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#001c39",
+                        "tertiary-fixed": "#bbe9ff",
+                        "on-secondary-container": "#3d0088",
+                        "surface": "#f8f9ff",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#4a7b8f",
+                        "on-primary": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#d3bbff",
+                        "tertiary-fixed-dim": "#9ccee4",
+                        "primary": "#005da7",
+                        "on-primary-fixed-variant": "#004883",
+                        "on-secondary-fixed": "#250059",
+                        "on-surface-variant": "#414751",
+                        "background": "#f8f9ff",
+                        "on-background": "#191c21",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e1e2e9",
+                        "primary-fixed": "#d4e3ff",
+                        "surface-container-highest": "#e1e2e9",
+                        "surface-container-high": "#e6e8ef",
+                        "on-tertiary-container": "#fbfdff",
+                        "primary-container": "#2976c7",
+                        "primary-fixed-dim": "#a4c9ff",
+                        "surface-tint": "#0060ac",
+                        "on-surface": "#191c21",
+                        "secondary-fixed": "#ebddff",
+                        "inverse-on-surface": "#eff0f8",
+                        "secondary": "#6f43c0",
+                        "surface-dim": "#d8dae1",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-container": "#a97efd",
+                        "outline": "#717783",
+                        "on-tertiary-fixed-variant": "#154d5f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+
+        
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-clip {
+            border-radius: 0 0 3rem 0;
+        }
+        .glass-card {
+            background:#85C79A;
+            backdrop-filter: blur(20px);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg,#85C79A, #281C59);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            /* 🌍 Cinematic sky glow */
+.hero-sky {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 60%, rgba(0,93,167,0.25), transparent 60%),
+              linear-gradient(to top, #050b1a, #0b1f3a);
+  overflow: hidden;
+}
+
+/* ✈️ Cinematic curved flight path */
+@keyframes cinematicFlight {
+  0% {
+    transform: translate(-60%, 120%) rotate(-10deg) scale(0.8);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  50% {
+    transform: translate(10%, 10%) rotate(5deg) scale(1);
+  }
+  100% {
+    transform: translate(80%, -140%) rotate(15deg) scale(1.05);
+    opacity: 0;
+  }
+}
+
+.plane-wrapper {
+  position: absolute;
+  left: 50%;
+  bottom: -120px;
+  animation: cinematicFlight 10s cubic-bezier(0.25, 1, 0.5, 1) infinite;
+  z-index: 50;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.4));
+}
+
+/* 💨 Jet trail particles */
+@keyframes trail {
+  0% { opacity: 0.7; transform: translateY(0) scale(0.6); }
+  100% { opacity: 0; transform: translateY(-180px) scale(2.2); }
+}
+
+.trail {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  background: rgba(255,255,255,0.6);
+  border-radius: 50%;
+  animation: trail 3s linear infinite;
+}
+
+.trail:nth-child(1) { animation-delay: 0s; }
+.trail:nth-child(2) { animation-delay: 0.4s; }
+.trail:nth-child(3) { animation-delay: 0.8s; }
+
+/* ☁️ Cinematic slow clouds (depth layers) */
+@keyframes cloudDrift {
+  0% { transform: translateX(-20vw); }
+  100% { transform: translateX(120vw); }
+}
+
+.cloud {
+  position: absolute;
+  opacity: 0.25;
+  filter: blur(1px);
+  animation: cloudDrift linear infinite;
+}
+
+.cloud.layer1 { bottom: 10%; animation-duration: 60s; }
+.cloud.layer2 { bottom: 25%; animation-duration: 90s; opacity: 0.18; }
+.cloud.layer3 { bottom: 40%; animation-duration: 120s; opacity: 0.12; }
+
+/* 🌫 Atmospheric haze */
+.haze {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at bottom, rgba(255,255,255,0.08), transparent 60%);
+  pointer-events: none;
+}
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm dark:shadow-none">
+<nav class="flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+    
+<div class="flex items-center gap-3">
+  
+  <!-- 🖼️ Your Logo Image -->
+  <img 
+    src="logo.png" 
+    alt="Auralis Logo" 
+    class="h-10 w-10 object-contain rounded-lg"
+  />
+
+  <!-- Brand Name -->
+  <span class="text-2xl font-bold tracking-tighter text-blue-900 dark:text-blue-100 font-headline">
+    Auralis
+  </span>
+
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-blue-700 dark:text-blue-400 font-bold border-b-2 border-blue-600 font-label text-sm uppercase tracking-widest transition-colors hover:text-blue-500" href="#">Destinations</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-label text-sm uppercase tracking-widest transition-colors hover:text-blue-500" href="services.html">Services</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-label text-sm uppercase tracking-widest transition-colors hover:text-blue-500" href="hidden_gems.html">Hidden Gems</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-label text-sm uppercase tracking-widest transition-colors hover:text-blue-500" href="Reviews.html">Reviews</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-label text-sm uppercase tracking-widest transition-colors hover:text-blue-500" href="food.html">Food</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium font-label text-sm uppercase tracking-widest transition-colors hover:text-blue-500" href="maps.html">Map</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-surface-container rounded-full px-4 py-2">
+<span class="material-symbols-outlined text-outline text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm font-label" placeholder="Search..." type="text"/>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-full font-semibold text-sm transition-transform active:scale-95 duration-150">Plan My Trip</button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center pt-20 px-8 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="cinematic wide shot of a tropical beach with turquoise water, white sand, and leaning palm trees at sunset with soft pastel skies" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATRHbxduMJr5GXNXQ29rxHtuh-vVmgedvYkWqn1pa0QF8OULiMip67bmhNzFzwah6d0gi3mBfYUe1gnSlmL2Moa0prf7iHywiiCOcNONSZiTNTdPyMEoMFy6fMKT8l7Esbhd7ykdZYmvxvs-YxZg4zbOl-mDwxdY7SMhMCRFu-0H_g5jA7a-h-Bb2aNJ77Yq2EqDeA-N6M8ixR_Eesm3TcQ8zPJoEyZYJpyX2ll5FiTRQcQSJ7dQUcot6zJbuRNLb1RuGcjOQ67EI"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-4xl">
+<span class="font-label uppercase tracking-[0.3em] text-primary font-bold mb-4 block">Adventure Awaits</span>
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold tracking-tight text-on-surface mb-6 leading-[1.1]">
+                    Explore the world <br/> <span class="text-gradient">with us</span>
+</h1>
+<p class="text-on-surface-variant text-xl md:text-2xl max-w-xl mb-10 leading-relaxed font-body">
+                    Discover beautiful destinations &amp; unforgettable experiences. Plan your trip with our curated editorial guides.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-10 py-5 rounded-xl font-bold text-lg shadow-xl shadow-primary/20 hover:scale-105 transition-all">Plan your Trip</button>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-10 py-5 rounded-xl font-bold text-lg hover:bg-secondary-container transition-all">View Gallery</button>
+</div>
+</div>
+</section>
+<!-- Destination Filter & Trending -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-8">
+<div>
+<h2 class="font-headline text-4xl font-bold mb-4">Trending Places</h2>
+<div class="flex flex-wrap gap-2">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-medium text-sm">All</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-variant font-medium text-sm transition-colors">Beach</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-variant font-medium text-sm transition-colors">Mountain</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-variant font-medium text-sm transition-colors">City</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-variant font-medium text-sm transition-colors">Adventure</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-variant font-medium text-sm transition-colors">Nature</button>
+</div>
+</div>
+<div class="w-full md:w-64 bg-surface-container rounded-2xl p-4">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant mb-2 block">Price Range</label>
+<input class="w-full h-2 bg-outline-variant rounded-lg appearance-none cursor-pointer accent-primary" type="range"/>
+<div class="flex justify-between mt-2 font-label text-[10px] text-on-surface-variant">
+<span>BUDGET</span>
+<span>STANDARD</span>
+<span>LUXURY</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+<!-- Bali -->
+<div class="group relative rounded-lg overflow-hidden h-[450px] transition-all hover:-translate-y-2">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="lush green rice terraces in Bali at dawn with soft morning mist and warm sunlight filtering through palm trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA67KZMEDDP1_fupRd5FpEaZSh9Nnjn40Y4G8CgChT9VbeYDJx5nhDVyu9xzrBPK9JHgFeUD4KHY3NXooiGdDYqTCA9IMifnmg3xgAvhL1Y39kbbCxoOUIzH5xI11yweVmbd20pjZSbom838bVuzQYmQ_hCiWYX5d1Bg-8FrrGaLPkHG9aEPsJTqVNg_KKxiQrA3JuWZsps3B-QatPG_FGdFp-2lDRcAdZUIQS9G-Ml8uRW-vYOU1pvRDYawZRXl8mOv7Uw-28ysWo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-0 p-6">
+<h3 class="text-white font-headline text-2xl font-bold mb-2">Bali</h3>
+<p class="text-white/80 text-sm line-clamp-2">Tropical paradise with pristine beaches and spiritual culture.</p>
+</div>
+</div>
+<!-- Paris -->
+<div class="group relative rounded-lg overflow-hidden h-[450px] transition-all hover:-translate-y-2">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="the Eiffel Tower at twilight with city lights sparkling and a deep blue sky behind it in Paris" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyzzg5vEGTU3y7459Qfu5YCxiONWeq6ZHDnawRtW1vhOmYRtIFmtQof0CxDZo_IrvRp3V_l9tIAsKL1gBzJSo1sG5OWBAcNenfwn-B3Dsz9cEQtYv2T2xCTfKdEoVkeFZ5UUNKIQYbEhXWSYbpznPcUUWmcNKMUDECOVukuJIUMaxh2XI8Ep1PtR8-5gXZBlmGYGs5YYvjnxyztel7kwpwvTojixWK3kl5YoPcxNHfPc4f0dLISMxbLpGxkEfZQsB5iZAVX2GZ5dE"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-0 p-6">
+<h3 class="text-white font-headline text-2xl font-bold mb-2">Paris</h3>
+<p class="text-white/80 text-sm line-clamp-2">The city of light, romance, and world-class culinary art.</p>
+</div>
+</div>
+<!-- Switzerland -->
+<div class="group relative rounded-lg overflow-hidden h-[450px] transition-all hover:-translate-y-2">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="majestic snow-capped Swiss Alps under a clear blue sky with a crystal clear alpine lake in foreground" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB_2nyVJeQFxJ59cI4GNXZTPkcRwQiX9RW9CKgNTwiS01OvdJGaMjtyUd1NxGmvCnlSPPxHYQukmBmkM9o49kaW5cVfXQK5vxdHePJGvrqkNZFDpnwU-nfrJg3v5Kw5Z5FHMI-Pp_4w5wvtV7lBvz1wSC_qT5h55m1nPWuwg0kaHvZFOPPSz0bGlptXw3wInN-KzUi6ZsSLIS_6bvvwm0fUYICnmg335lmdjVNWGsDTitnlxlN9FWBmFNQPna7mr8okIVoY_bVJlw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-0 p-6">
+<h3 class="text-white font-headline text-2xl font-bold mb-2">Switzerland</h3>
+<p class="text-white/80 text-sm line-clamp-2">Breathtaking alpine scenery and luxury mountain retreats.</p>
+</div>
+</div>
+<!-- Dubai -->
+<div class="group relative rounded-lg overflow-hidden h-[450px] transition-all hover:-translate-y-2">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="modern skyline of Dubai featuring the Burj Khalifa with golden hour light reflecting off glass skyscrapers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD1LAML8lW6Mb_Fve9s6wOIYCJNwKqgTbUFxk1GX2sgO30XS9_ShMAWq7D1m7H3oSrjZ47W5z0vZy_d41Mn4mWCHJIm7GaBSRSsbVumq6vlvqS2aucOTuDK_GQOenpxf_1yO1MeyL4CIe03k6ozotWg7XtgrfcJAe7Igw6aLexHxtycdjBn4P3vL1M2AYUT96zeIkASFbe5GN4IeLm9dxpO5Qgwehcmbg6MGZHgV5V1Qw3YvWtS5vUZizdSNidI3thLDQn1knxUbLg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-0 p-6">
+<h3 class="text-white font-headline text-2xl font-bold mb-2">Dubai</h3>
+<p class="text-white/80 text-sm line-clamp-2">A futuristic oasis of luxury shopping and architectural wonders.</p>
+</div>
+</div>
+<!-- Goa -->
+<div class="group relative rounded-lg overflow-hidden h-[450px] transition-all hover:-translate-y-2">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="scenic beach in Goa with colorful shacks, sunset glow on the Arabian Sea, and palm trees framing the view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHbw5-nyHKAYSwtjjGTEuRBoo2vBWkYXFgGc-IhFA275j_SOPK02W29xA19TxrI8yA_EB35COyo5uJD2rF0-Nb2wuCJYQQ0lbHl8ai7DaYXs9J9GKsz3aRzTiVNpOxD_ezbX9HIqjwI_E-vfliCjR-ys5eFziTBUIAVzqLXqwIuXt6V8t4Zl79C8c8fiKCnYNrc1yCdbmuF11trQlZmZziAJSGCBG3A5C7FV7aLPyCwDOz_k2yl81sJKwYV-Oo2TF8EAX5iuGSPbs"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent"></div>
+<div class="absolute bottom-0 p-6">
+<h3 class="text-white font-headline text-2xl font-bold mb-2">Goa</h3>
+<p class="text-white/80 text-sm line-clamp-2">Vibrant beaches, heritage architecture, and coastal bliss.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services -->
+<section class="bg-surface-container-low py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl font-bold mb-4">Our Services</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">Comprehensive travel solutions tailored for the modern voyager, from the sky to the local streets.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-5 gap-8">
+<div class="flex flex-col items-center group">
+<div class="w-20 h-20 rounded-2xl bg-white flex items-center justify-center mb-4 shadow-sm group-hover:shadow-lg group-hover:bg-primary transition-all">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white">flight</span>
+</div>
+<span class="font-semibold font-headline">Flight booking</span>
+</div>
+<div class="flex flex-col items-center group">
+<div class="w-20 h-20 rounded-2xl bg-white flex items-center justify-center mb-4 shadow-sm group-hover:shadow-lg group-hover:bg-primary transition-all">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white">hotel</span>
+</div>
+<span class="font-semibold font-headline">Hotel booking</span>
+</div>
+<div class="flex flex-col items-center group">
+<div class="w-20 h-20 rounded-2xl bg-white flex items-center justify-center mb-4 shadow-sm group-hover:shadow-lg group-hover:bg-primary transition-all">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white">person_pin_circle</span>
+</div>
+<span class="font-semibold font-headline">Tour guide</span>
+</div>
+<div class="flex flex-col items-center group">
+<div class="w-20 h-20 rounded-2xl bg-white flex items-center justify-center mb-4 shadow-sm group-hover:shadow-lg group-hover:bg-primary transition-all">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white">edit_calendar</span>
+</div>
+<span class="font-semibold font-headline text-center">Custom travel planning</span>
+</div>
+<div class="flex flex-col items-center group">
+<div class="w-20 h-20 rounded-2xl bg-white flex items-center justify-center mb-4 shadow-sm group-hover:shadow-lg group-hover:bg-primary transition-all">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-white">verified_user</span>
+</div>
+<span class="font-semibold font-headline">Travel insurance</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Hidden Gems & Spinner -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<label class="font-label uppercase tracking-widest text-primary font-bold mb-4 block">Exclusive Discoveries</label>
+<h2 class="font-headline text-5xl font-bold mb-8">Hidden Gems near your destination</h2>
+<div class="space-y-6">
+<div class="flex gap-6 p-4 rounded-lg bg-surface-container-low hover:bg-white hover:shadow-xl transition-all cursor-pointer">
+<img class="w-24 h-24 rounded-lg object-cover" data-alt="a secluded crystal clear hidden cove in Italy with white pebbles and turquoise water surrounded by limestone cliffs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUNc979Rs_Cd0AIzdH80CYu3P3W4Zey7Y6alnogUQdJ5m-VdGw2riV25jtwKCTQUy2YP2PuM4B6PVT3gHphaI2rO4DUMbIJuGabZ9FR4KIYOsqRAuVjWFjTpgTjXUEqQsp0SDPIxfGelnOAe0v3kNZLqFzyslvyWl92SNewoust_cEbjGQMoGFOjw8P2LOkswDdEXAEjOoiUI78kXLEL6h-jUV9CONNX0aANXrAs-XZU744QjOUWl8MNI9NKfNABuyDD2PL_gwag8"/>
+<div>
+<h4 class="font-bold font-headline text-lg">Cala Luna, Sardinia</h4>
+<p class="text-sm text-on-surface-variant">A secluded beach reachable only by boat or a long trek.</p>
+</div>
+</div>
+<div class="flex gap-6 p-4 rounded-lg bg-surface-container-low hover:bg-white hover:shadow-xl transition-all cursor-pointer">
+<img class="w-24 h-24 rounded-lg object-cover" data-alt="foggy morning over an ancient Vietnamese hillside village with traditional houses and terraced gardens" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZL_wvErj7RQv08VaqiX-jBG1aTit0LZlpibEiT2z6CBgXFLNQTVpGnwKdczf0RsLSBy0WzSk2Q8JpIbGcA-VUlt8atCoxay4l2eV33-CbIKCz3QjyoyoCSdq-mYe7tVoLtYJN39lB9APvq2_yNyaZRWHaqudi3co6rgIuBVaVHBEFSQwHB-oe9XSOsRO8Z5LzlLv1lZK-438aVttwcRmMWdFitCojlpL1nGrgR3AoQtwkcYn-LtzbkedgXfLKb_Z_efGZX5dz29o"/>
+<div>
+<h4 class="font-bold font-headline text-lg">Sapa Valley, Vietnam</h4>
+<p class="text-sm text-on-surface-variant">Untouched terraced fields and indigenous culture in the north.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Destination Spinner -->
+<div class="bg-surface-container-high p-12 rounded-xl flex flex-col items-center">
+<h3 class="font-headline text-2xl font-bold mb-8">Can't Decide?</h3>
+<div class="relative w-72 h-72 mb-8">
+<div class="w-full h-full rounded-full border-8 border-white shadow-2xl relative overflow-hidden" style="background: conic-gradient(#005da7 0 20%, #6f43c0 20% 40%, #2f6276 40% 60%, #ba1a1a 60% 80%, #001c39 80% 100%);">
+<div class="absolute inset-0 flex items-center justify-center font-bold text-white text-[10px] uppercase tracking-tighter">
+<span class="absolute rotate-0 translate-y-[-100px]">Tokyo</span>
+<span class="absolute rotate-[72deg] translate-y-[-100px]">Rome</span>
+<span class="absolute rotate-[144deg] translate-y-[-100px]">Cairo</span>
+<span class="absolute rotate-[216deg] translate-y-[-100px]">Kyoto</span>
+<span class="absolute rotate-[288deg] translate-y-[-100px]">Peru</span>
+</div>
+</div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-white rounded-full shadow-md z-10"></div>
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 w-4 h-8 bg-on-background clip-path-polygon">
+<svg class="fill-current" viewbox="0 0 100 100"><polygon points="50,0 100,100 0,100"></polygon></svg>
+</div>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-bold shadow-lg shadow-primary/30 active:scale-95 transition-transform">Spin the Wheel</button>
+<p class="mt-4 text-sm text-on-surface-variant italic">Next Adventure: ???</p>
+</div>
+</div>
+</section>
+<!-- Ratings -->
+<section class="py-24 px-8 bg-surface">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-headline text-4xl font-bold mb-12">Travelers' Stories</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white p-8 rounded-lg shadow-sm border border-outline-variant/10">
+<div class="flex gap-1 text-yellow-400 mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant mb-6 italic">"The itinerary was perfectly balanced. We saw the main sights but also experienced local life in a way we couldn't have planned ourselves."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full" data-alt="portrait of a young woman with a warm smile and professional demeanor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeSGQPrFiD74yqcsryaub7vrQqlME_tmSg2NEDBEoAKvH8SKg6jPkDIvgc4WEY1O_k_g4LWSE0PNN49YGCS-tI5ABqUAc4o1iDUNuE-jqspN-thhwicxzNmSfKcoTmqQuFd1D9KGGpJBB8jZxFNr66N38f0hKqlai8fi7k00SKOOhFNVH0e8VVhxYz2_Ze2D6yV-ZtKZUcGJe5gTzq01rGT8GfACIMiu-vVMKNBjRtmgiI90JsF7-BecKv9JdIWKd4yvExNXJiKPE"/>
+<div>
+<h5 class="font-bold">Sarah Jenkins</h5>
+<span class="text-xs text-outline">Traveled to Switzerland</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-lg shadow-sm border border-outline-variant/10">
+<div class="flex gap-1 text-yellow-400 mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant mb-6 italic">"Unbelievable attention to detail. Every transfer was on time and the hotels exceeded all of our expectations. Best trip ever!"</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full" data-alt="portrait of a smiling man in casual attire with natural outdoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCokrhoVse-q48qyt8jO-937e5tJ8w6xiRbOOUxwrT5Yv_VEh60T26ch35xU2Ac4hXkspvTXfFkYGTcvmCmKs9kkqbopR2pZ0nCuNlPRfntkMm3Lf0d3TeNLasXxg9dhjSc7rmr-4pb19MwigCwTAkWKBqJhlVdYpIdOJIfqVVrLEHUSHdgkqHsh2-fIl-5QIW_NevqpeuCwxOKobN4zvqqmLVwl06Klg56p6gd_Pa1sGNnorst4aEV5YVAseGpYwCJoVhIz5taDwQ"/>
+<div>
+<h5 class="font-bold">Mark Thompson</h5>
+<span class="text-xs text-outline">Traveled to Bali</span>
+</div>
+</div>
+</div>
+<div class="bg-white p-8 rounded-lg shadow-sm border border-outline-variant/10">
+<div class="flex gap-1 text-yellow-400 mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">star</span>
+</div>
+<p class="text-on-surface-variant mb-6 italic">"The hidden gems suggested near Paris were the highlight of our honeymoon. We found a small vineyard that felt like our own secret."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full" data-alt="portrait of a confident woman in business casual attire with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYDhRdhIpkGv7C6b4wVyADVNMeloPHvBp4W2mLSTQexqQCRyAtb40JfDwfAC_VFto-nUQOJSSET_Alkb3lbjkcjYzsxaAF5HDZs1ydD5i9Iyl3KPmPDUSdUmTtsN7aGBlp50aRAyR0HqFCcgV_Oa0do2f5jngc7gy5QP_8UcL8ESiU-lqFuIlBy55JZv2y7FWH9hVND_m_eNpHEV7TiwG8sYMl9tGLccFfNjLB-uEBNex5a-qSH46KgukQ2uWF5zXCnz473y2ywAw"/>
+<div>
+<h5 class="font-bold">Elena Rodriguez</h5>
+<span class="text-xs text-outline">Traveled to Paris</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery & Food -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<h2 class="font-headline text-4xl font-bold mb-12">Visual Experiences</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+<div class="row-span-2 col-span-2">
+<img class="w-full h-full object-cover rounded-lg" data-alt="authentic Italian restaurant interior with rustic wooden tables, cozy lighting, and a steaming Margherita pizza on the counter" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbrLTvY9GI0JFNSDsP_pUBWnJzXVW_tZVc8X3VSFtfTrIs8MMYX3aIuKue_fvuvMPWFgUrrOZxIN3r4krh7JFWGuIhrAWPtLLPPinpUGvekhC4v4b5xqcoHY801qMaEFKb6fKkLrtPpEwxSho2OmpA-SbPfxQ6_vfRmrpxLStGwqwUsy8-3ROeNQILtChP9I3Vl2qZbSQ9DTFOYebxu_4ewBfKuHNLfNEnmo96fwv45iD5X1ggsg4-RQgUrq_K_Nc4gLCgvbtbZOA"/>
+</div>
+<div class="col-span-1">
+<img class="w-full h-full object-cover rounded-lg" data-alt="vibrant Thai street food market stall with steaming bowls of spicy Pad Thai noodles and fresh herbs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIonmwHI43qLx4I4Ef1ptvgLUcljy1UeqUXVwWfG22tDU4YS8bQQx8AQHympUrlTPZ4AxZaiETiW6_hRlY1bHTer_oxiwa5Itr3uuJ0B5b4bJaexFTXqxJ7OkokerxhHPRBjAWuG280VKOhpo514xWiiTCvJo6ko8tcmJcUhvdKXUIuNv3zp721Cv0gSidqWLMVkWWzRcKfe4f3JF2SboP9PqsVbsDvO106zOIQgbOvu_wkSGm9zsAk1VkFHcDidv7qxfJfQpKrKo"/>
+</div>
+<div class="col-span-1">
+<img class="w-full h-full object-cover rounded-lg" data-alt="elaborate Indian Thali on a silver platter featuring various curries, rice, naan bread, and chutneys in small copper bowls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrvSl6PJMVtTWjRgFG-LUqota6wFC2RJwGr2sLHKnI8KSW2qVUIEt-Gr5smy3ek0NjG-Dm45HtL_9VSSu96SZgmkR_XV1F5UqADh7p-jarGR3g2_V0Sxer11rNEF3UNM0TCBeWK_jnX75DdPtZu3ETooNaD1-WDMtpdLVr7LgBp34KY5BSPY8aChR0v6zK4J0aAQFGFm1Ha7Hkqj_Y0NJymU8T7pEqmPVvWw0-1fkUL26QREDzBN9fLxt-2fOGdI3ajjQto4blEPs"/>
+</div>
+<div class="row-span-2 col-span-1">
+<img class="w-full h-full object-cover rounded-lg" data-alt="stunning vertical landscape of a mountain hiking trail with a lone traveler overlooking a deep valley lake" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwm4FLHV9gHXPxfxuGElKcy_Cva773tymm1Wq5u7ns71uwGgHWhSpIYH_55wmFOdqekULjzRsEetfAm0RnhuvhSXvLnk1MyYESo57Rs70J5fuKpcdGX6U2qDXIJ9Nq21UXWOmLbDR4iln46tIpUAB42puJUNwqZ6hUXFwq3tiUTAMBMxux-57aFEBgqIi3O0xH1i6CIIT-ebvxeWrKSSwmnnHPOVedPDC70ThWyNAZGFccwC1DZq4cDahKJhN2iiquosHHRp3PvXw"/>
+</div>
+<div class="col-span-1">
+<img class="w-full h-full object-cover rounded-lg" data-alt="colorful street art and vibrant murals on the walls of an urban neighborhood in Lisbon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWttZqXHOdvyNibz6HAM6-qZL47cKiGP6xxUPaEmjpZLAofM0fIoQ7y1yLMri3MjwKaK8u9Z9sfjzUoA0cNMz8u9j1V3NvG-MnXsEdxF1cipJ1ZxKrvQhl76fhfAjX6XrjqJNL2c9VaSxI90v6R8vTLSp1xJ0yp6G8K-5Ik0f8r5KiXeoOhIYoMeCvkknBC4qNM4gX5UTpzJrYxR0wUblOjG4WnfqyGXDHK3-ydDDj6UJPwH1l6lILM7sFPkG9jp9pTXiWLqpDspk"/>
+</div>
+</div>
+</section>
+<!-- Map Section -->
+<section class="py-24 px-8 bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="rounded-xl overflow-hidden shadow-2xl relative">
+<div class="absolute top-8 left-8 z-10 glass-card p-6 rounded-lg max-w-sm">
+<h4 class="font-headline font-bold text-xl mb-2">Live Adventures</h4>
+<p class="text-sm text-on-surface-variant mb-4">See where our voyagers are currently exploring across the globe.</p>
+<div class="space-y-3">
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 bg-red-500 rounded-full animate-pulse"></span>
+<span class="text-sm font-medium">124 people in Tokyo</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 bg-blue-500 rounded-full animate-pulse"></span>
+<span class="text-sm font-medium">89 people in Paris</span>
+</div>
+</div>
+</div>
+<img class="w-full h-[500px] object-cover grayscale opacity-80" data-alt="stylized monochrome world map with subtle glowing blue dots representing major cities and flight path lines connecting them" data-location="Global" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY3mQRfStIhck4WOWA_blhh-QqyYKRfxvbr1cEf2XNdBSIz1xESY0D4BbmLirzNJo299AWuBtYw9YbC3_-t9-ImNJLCWp6q1RXi1KKN9EA6Qg_OswsAlcsnvJZik6B2kwnn5A1O6rAR-F8amP4ZUNI-jBA9GmcWsu8KcV_0bbxgeU-Ed8XuWEe9SDBJe0Qht-3W7_mNaujaTMxE-X4ufskFpWpu2l6j7E1PxuxPypHtFM4QU5Cxak5Ilpm5McvNuFZn0fJhkw5KBs"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="relative">
+<span class="material-symbols-outlined text-primary text-5xl absolute -top-12 -left-6 drop-shadow-lg">location_on</span>
+<span class="material-symbols-outlined text-secondary text-4xl absolute bottom-12 right-24 drop-shadow-lg">location_on</span>
+<span class="material-symbols-outlined text-tertiary text-4xl absolute top-32 right-64 drop-shadow-lg">location_on</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="py-32 px-8 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-secondary opacity-90 z-0"></div>
+<div class="max-w-4xl mx-auto text-center relative z-10">
+<h2 class="font-headline text-5xl md:text-7xl font-extrabold text-white mb-8 tracking-tight">Start your journey today</h2>
+<p class="text-white/80 text-xl mb-12 max-w-2xl mx-auto">Join thousands of travelers who found their dream destination with Voyager. Your next chapter begins here.</p>
+<button class="bg-white text-primary px-12 py-5 rounded-xl font-bold text-xl hover:scale-105 transition-all shadow-2xl">Book your trip</button>
+</div>
+<!-- Floating icons for background decoration -->
+<div class="absolute top-20 left-20 text-white/10 select-none">
+<span class="material-symbols-outlined text-9xl">explore</span>
+</div>
+<div class="absolute bottom-20 right-20 text-white/10 select-none">
+<span class="material-symbols-outlined text-9xl">travel_explore</span>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-slate-50 dark:bg-slate-950 flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="text-xl font-bold text-blue-900 dark:text-blue-100 font-headline">Voyager</div>
+<p class="text-slate-500 dark:text-slate-500 text-sm max-w-xs text-center md:text-left font-body">Crafting unforgettable global experiences with an editorial touch since 2024.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8 md:gap-12">
+<a class="text-slate-500 dark:text-slate-500 font-body hover:underline decoration-blue-500/30 transition-all ease-in-out" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-500 font-body hover:underline decoration-blue-500/30 transition-all ease-in-out" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-500 font-body hover:underline decoration-blue-500/30 transition-all ease-in-out" href="#">Travel Insurance</a>
+<a class="text-slate-500 dark:text-slate-500 font-body hover:underline decoration-blue-500/30 transition-all ease-in-out" href="#">Contact Us</a>
+<a class="text-slate-500 dark:text-slate-500 font-body hover:underline decoration-blue-500/30 transition-all ease-in-out" href="#">Partner Program</a>
+</div>
+<div class="text-slate-500 dark:text-slate-500 text-sm font-body text-center md:text-right">
+            © 2026 
+        </div>
+</footer> 
+
+<!-- Diagonal Airplane with trailing cloud smoke -->
+<style>
+#plane-container{
+    position: fixed;
+    bottom: -150px;
+    left: -150px;
+    font-size:120px;
+    z-index:0;
+    animation: flyDiagonal 12s linear infinite;
+    pointer-events:none;
+}
+
+/* multiple smoke clouds */
+.smoke{
+    position:absolute;
+    width:30px;
+    height:30px;
+    background:rgba(220,220,220,0.7);
+    border-radius:50%;
+    filter: blur(8px);
+    animation: smokeTrail 12s linear infinite;
+}
+
+.smoke:nth-child(2){ animation-delay:1s; left:-20px; bottom:-10px;}
+.smoke:nth-child(3){ animation-delay:2s; left:-40px; bottom:-20px;}
+.smoke:nth-child(4){ animation-delay:3s; left:-60px; bottom:-30px;}
+
+@keyframes flyDiagonal{
+    0%{
+        transform: translate(0,0) rotate(-35deg);
+        opacity:1;
+    }
+    85%{
+        transform: translate(120vw,-120vh) rotate(-35deg);
+        opacity:1;
+    }
+    100%{
+        transform: translate(130vw,-130vh) rotate(-35deg);
+        opacity:0;
+    }
+}
+
+@keyframes smokeTrail{
+    0%{opacity:0.8; transform: scale(0.6);}
+    50%{opacity:0.4; transform: scale(1.3);}
+    100%{opacity:0;}
+}
+</style>
+
+<div id="plane-container">
+✈
+<div class="smoke"></div>
+<div class="smoke"></div>
+<div class="smoke"></div>
+</div>
+
+</body></html>

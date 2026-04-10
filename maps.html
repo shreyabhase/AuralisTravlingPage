@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f8f9ff",
+                        "on-primary-fixed": "#001c39",
+                        "surface-dim": "#d8dae1",
+                        "secondary-fixed": "#ebddff",
+                        "primary-container": "#2976c7",
+                        "on-primary-container": "#fdfcff",
+                        "surface-container": "#ecedf5",
+                        "secondary-container": "#a97efd",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f8f9ff",
+                        "on-tertiary-container": "#fbfdff",
+                        "primary-fixed": "#d4e3ff",
+                        "outline-variant": "#c1c7d3",
+                        "surface-container-highest": "#e1e2e9",
+                        "primary": "#005da7",
+                        "on-secondary-container": "#3d0088",
+                        "outline": "#717783",
+                        "inverse-on-surface": "#eff0f8",
+                        "secondary-fixed-dim": "#d3bbff",
+                        "on-tertiary-fixed": "#001f29",
+                        "on-secondary-fixed": "#250059",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e6e8ef",
+                        "background": "#f8f9ff",
+                        "surface-tint": "#0060ac",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-surface-variant": "#414751",
+                        "tertiary-container": "#4a7b8f",
+                        "on-error-container": "#93000a",
+                        "inverse-surface": "#2e3036",
+                        "tertiary-fixed-dim": "#9ccee4",
+                        "secondary": "#6f43c0",
+                        "primary-fixed-dim": "#a4c9ff",
+                        "on-surface": "#191c21",
+                        "on-secondary-fixed-variant": "#5727a6",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-low": "#f2f3fb",
+                        "on-tertiary-fixed-variant": "#154d5f",
+                        "on-primary-fixed-variant": "#004883",
+                        "tertiary": "#2f6276",
+                        "surface-variant": "#e1e2e9",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#bbe9ff",
+                        "inverse-primary": "#a4c9ff",
+                        "on-background": "#191c21"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .map-gradient-overlay {
+            background: linear-gradient(to right, rgba(248, 249, 255, 0.9) 0%, rgba(248, 249, 255, 0) 40%);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #c1c7d3;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface overflow-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl shadow-sm dark:shadow-none flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="flex items-center gap-3">
+  
+  <!-- 🖼️ Your Logo Image -->
+  <img 
+    src="logo.png" 
+    alt="Auralis Logo" 
+    class="h-10 w-10 object-contain rounded-lg"
+  />
+
+  <!-- Brand Name -->
+  <span class="text-2xl font-bold tracking-tighter text-blue-900 dark:text-blue-100 font-headline">
+    Auralis
+  </span>
+
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-500 dark:hover:text-blue-300 transition-colors font-label text-[10px] uppercase tracking-widest" href="tourism.html">Destinations</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-500 dark:hover:text-blue-300 transition-colors font-label text-[10px] uppercase tracking-widest" href="services.html">Services</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-500 dark:hover:text-blue-300 transition-colors font-label text-[10px] uppercase tracking-widest" href="hidden_gems.html">Hidden Gems</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-500 dark:hover:text-blue-300 transition-colors font-label text-[10px] uppercase tracking-widest" href="Reviews.html">Reviews</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-blue-500 dark:hover:text-blue-300 transition-colors font-label text-[10px] uppercase tracking-widest" href="food.html">Food</a>
+<a class="text-blue-700 dark:text-blue-400 font-bold border-b-2 border-blue-600 font-label text-[10px] uppercase tracking-widest" href="maps.html">Map</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center bg-surface-container-highest px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-outline text-sm">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-sm placeholder:text-outline w-32" placeholder="Search the globe..." type="text"/>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-full font-bold text-sm hover:scale-95 duration-150 transition-transform">
+                Plan My Trip
+            </button>
+</div>
+</nav>
+<!-- Main Map Canvas -->
+<main class="relative w-full h-screen pt-16 flex overflow-hidden">
+<!-- Interactive Map Element -->
+<div class="absolute inset-0 z-0">
+<img alt="World Map View" class="w-full h-full object-cover grayscale-[20%] brightness-95" data-alt="Detailed artistic map visualization of Mediterranean coastlines with soft twilight blues, topographical depth, and glowing city light points" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa27uzvbyFhKS3aLtUP713f8selwae0cKtpVTpiJtDunIgxBjDofwnee_uEQQKI2OzVkMYECsA9mOoDNa02fROHfcfyMSoawZ4FUSQJ9UMqWAXshF72nF7IlAkoHWLk7bJWhBnxH2kfI2dD3ZwxoniIhUVT1fU6jxnGLVz0LDCSZqSLnTd4jh1dQUXwHhzdCPdcq0rdjCaAYxW6LCGAdGX-0J8qSG24cSFgbUuudYHvcTx3_shRm2SApfSd_B6oxCK-95ZW3i-fXg"/>
+<!-- Map UI Overlays -->
+<div class="absolute inset-0 map-gradient-overlay pointer-events-none"></div>
+<!-- Map Markers (Pins) -->
+<div class="absolute top-[35%] left-[45%] group cursor-pointer">
+<div class="bg-primary text-on-primary p-2 rounded-full shadow-lg border-2 border-white scale-100 group-hover:scale-125 transition-transform">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl">
+<p class="text-xs font-bold text-primary">Santorini, Greece</p>
+</div>
+</div>
+<div class="absolute top-[55%] left-[58%] group cursor-pointer">
+<div class="bg-secondary text-on-secondary p-2 rounded-full shadow-lg border-2 border-white scale-100 group-hover:scale-125 transition-transform">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">landscape</span>
+</div>
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl">
+<p class="text-xs font-bold text-secondary">Swiss Alps</p>
+</div>
+</div>
+<div class="absolute top-[42%] left-[25%] group cursor-pointer">
+<div class="bg-tertiary text-on-tertiary p-2 rounded-full shadow-lg border-2 border-white scale-100 group-hover:scale-125 transition-transform">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">waves</span>
+</div>
+<div class="absolute -top-12 left-1/2 -translate-x-1/2 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl">
+<p class="text-xs font-bold text-tertiary">Azores, Portugal</p>
+</div>
+</div>
+</div>
+<!-- Sidebar Destinations -->
+<aside class="relative z-10 w-96 h-full p-6 flex flex-col gap-6">
+<div class="bg-surface-container-lowest/80 backdrop-blur-2xl rounded-xl p-6 shadow-2xl flex flex-col h-[calc(100vh-140px)] border border-white/20">
+<div class="mb-6">
+<p class="font-label text-[10px] uppercase tracking-widest text-primary font-bold mb-1">Curation</p>
+<h2 class="font-headline text-2xl font-extrabold text-on-surface tracking-tight">Top Destinations</h2>
+</div>
+<div class="flex-1 overflow-y-auto custom-scrollbar pr-2 space-y-4">
+<!-- Destination Card 1 -->
+<div class="group bg-surface-container-low hover:bg-primary/5 rounded-lg p-4 transition-all cursor-pointer border border-transparent hover:border-primary/10">
+<div class="flex gap-4 items-start">
+<div class="relative w-20 h-20 shrink-0">
+<img alt="Santorini" class="w-full h-full object-cover rounded-lg shadow-md" data-alt="Stunning sunset view of whitewashed Santorini buildings with deep blue domes and turquoise sea in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuIbhM1_IvKo8CRS04-5q17kfpT9BGGHpE7ZWggMm6yYViaQNgDd5Df8qWrI1Duw9GOHuyR56cjbmzB5nmJ1SfMXKbtbixLmBnRejriSdedvH0bTTzbFDsKpzV-u3DxVTtD70K2AqGwGYYTkmg6MTmmUi0VqHEXcEzAt1bWV1T4s3yWbb9Q2-DnzsoFRxie24iugSeEJEQgSxgTCwZGsRuehoPGluzHU-iC1vaclqoJG0RVgDxOJKrtU8xJN2dAxpGe1kpp3E5nPY"/>
+<span class="absolute -top-2 -right-2 bg-primary text-on-primary text-[10px] font-bold px-2 py-0.5 rounded-full">#1</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface text-sm">Santorini, Greece</h3>
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-2 leading-relaxed">Iconic caldera views and world-famous sunset vistas over the Aegean.</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded">BEACH</span>
+<span class="text-[10px] font-medium text-outline">4.9 (12k reviews)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Destination Card 2 -->
+<div class="group bg-surface-container-low hover:bg-secondary/5 rounded-lg p-4 transition-all cursor-pointer border border-transparent hover:border-secondary/10">
+<div class="flex gap-4 items-start">
+<div class="relative w-20 h-20 shrink-0">
+<img alt="Swiss Alps" class="w-full h-full object-cover rounded-lg shadow-md" data-alt="Breathtaking snowy peaks of the Swiss Alps reflected in a crystal clear turquoise mountain lake under a bright blue sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1WVKmrcVgZ_oYJBDi4FXEHRJMobb_exP9Hh7h3sFKbNULtiYlFXxyGPMnyCHsJomGK2wjvVsJ7PHpJtGUvPTeR9UGt-oPLUPJ640DRfY4mfNnehe7I2vGX7dviWZdBMqTSdoiCW2tz3pP7eWEoCE0Glp6Y2E2iGAOHJ1FJ3VJG4EuKRebSkJ6Rae9OT8WyTLCZYMsR9HDSIcJafxRlCBA3sj30VFt-uglLQwmISRIiFHeIDmE7bJ3TV7sDvCjYzICdvAoxiVZWe8"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface text-sm">Swiss Alps, CH</h3>
+<span class="material-symbols-outlined text-secondary text-sm">star</span>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-2 leading-relaxed">Pristine snow-capped peaks and luxury chalets for the ultimate escape.</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="text-[10px] font-bold text-secondary bg-secondary/10 px-2 py-0.5 rounded">MOUNTAIN</span>
+<span class="text-[10px] font-medium text-outline">4.8 (8k reviews)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Destination Card 3 -->
+<div class="group bg-surface-container-low hover:bg-tertiary/5 rounded-lg p-4 transition-all cursor-pointer border border-transparent hover:border-tertiary/10">
+<div class="flex gap-4 items-start">
+<div class="relative w-20 h-20 shrink-0">
+<img alt="Azores" class="w-full h-full object-cover rounded-lg shadow-md" data-alt="Lush green volcanic hills of Azores islands with dramatic misty cliffs plunging into the deep blue Atlantic ocean" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSMr0ah1tPwFeTwTZr4LlmtPmtWy55Ff3gZSSVoqV1shNtyqIxBbtZuBH5xqJwE_7BxCURTyLMiB51ReRBN8cB_j3VU8nxYvzWLkW2xzjbDPp9AD4uABndBTdaez-ulPo-QdA0Km3ODvGFqo1i72lTBgJGBt0hUd64-MnSLD-FadBskM2p7aTSnVD5c9qBhlhekfTB20zvt6vUpLq-XLZSQFOO1mcu_SFbZ597E0zerJFz7boILboJE_07zCmHczmHx0hcSmS0XiA"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface text-sm">Azores, Portugal</h3>
+<span class="material-symbols-outlined text-tertiary text-sm">star</span>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-2 leading-relaxed">Hidden volcanic wonders and lush thermal pools in the Atlantic.</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="text-[10px] font-bold text-tertiary bg-tertiary/10 px-2 py-0.5 rounded">NATURE</span>
+<span class="text-[10px] font-medium text-outline">4.7 (5k reviews)</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Destination Card 4 -->
+<div class="group bg-surface-container-low hover:bg-primary/5 rounded-lg p-4 transition-all cursor-pointer border border-transparent hover:border-primary/10">
+<div class="flex gap-4 items-start">
+<div class="relative w-20 h-20 shrink-0">
+<img alt="Maldives" class="w-full h-full object-cover rounded-lg shadow-md" data-alt="Golden sunrise over a tranquil tropical lagoon with palm trees silhouetted against a vibrant orange and purple sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwhhFnhMWiTq4ab0AIkN8fFSudI9nFkoO5S7uPWaa1i4RyJSW8OixCETwCUZqBq-QYzTdJNr_gR8uvi9GmakXusG9QCKGn0ZmZXFcwsC0MFjngM91stiykhvt9ZH6Ls1IdZIEUDbeVTNfQMpNKsWL0lRCgDdcXWzpRQjnQDw7zkjgmkHX-L1JQ4UqY9YNj_di-6bkII1PuA076W2dhufoYxMcKNWIQpYHWiNrqxvzUf0Aa_4fB5iPXtYPChpUkefzadl7tI8U5-jY"/>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-start mb-1">
+<h3 class="font-headline font-bold text-on-surface text-sm">Maldives, Asia</h3>
+<span class="material-symbols-outlined text-primary text-sm">star</span>
+</div>
+<p class="text-xs text-on-surface-variant line-clamp-2 leading-relaxed">Ultra-luxe overwater villas and coral reefs with bioluminescent waters.</p>
+<div class="mt-2 flex items-center gap-2">
+<span class="text-[10px] font-bold text-primary bg-primary/10 px-2 py-0.5 rounded">ISLAND</span>
+<span class="text-[10px] font-medium text-outline">4.9 (20k reviews)</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-6 pt-6 border-t border-outline-variant/20 flex justify-between items-center">
+<p class="text-xs text-outline">Showing 14 regions</p>
+<button class="text-xs font-bold text-primary hover:underline">View Map Legend</button>
+</div>
+</div>
+</aside>
+<!-- Floating Action Buttons: Category Filters -->
+<div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-4">
+<div class="bg-surface-container-lowest/70 backdrop-blur-xl p-2 rounded-full shadow-2xl flex gap-2 border border-white/40">
+<button class="flex items-center gap-2 bg-primary text-on-primary px-5 py-3 rounded-full font-bold text-sm shadow-lg transition-all hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">landscape</span>
+                    Mountain
+                </button>
+<button class="flex items-center gap-2 bg-surface-container hover:bg-surface-container-high px-5 py-3 rounded-full font-bold text-sm transition-all hover:scale-105 active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">beach_access</span>
+                    Beach
+                </button>
+<button class="flex items-center gap-2 bg-surface-container hover:bg-surface-container-high px-5 py-3 rounded-full font-bold text-sm transition-all hover:scale-105 active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">location_city</span>
+                    Urban
+                </button>
+<button class="flex items-center gap-2 bg-surface-container hover:bg-surface-container-high px-5 py-3 rounded-full font-bold text-sm transition-all hover:scale-105 active:scale-95 text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">forest</span>
+                    Forest
+                </button>
+</div>
+<button class="w-14 h-14 bg-secondary text-on-secondary rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-90 transition-all border border-white/20">
+<span class="material-symbols-outlined">tune</span>
+</button>
+</div>
+<!-- Map Controls -->
+<div class="absolute right-8 bottom-8 flex flex-col gap-3 z-20">
+<button class="w-12 h-12 bg-surface-container-lowest/80 backdrop-blur-md rounded-xl flex items-center justify-center text-on-surface shadow-xl border border-white/20 hover:bg-white transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+<button class="w-12 h-12 bg-surface-container-lowest/80 backdrop-blur-md rounded-xl flex items-center justify-center text-on-surface shadow-xl border border-white/20 hover:bg-white transition-colors">
+<span class="material-symbols-outlined">remove</span>
+</button>
+<button class="w-12 h-12 bg-surface-container-lowest/80 backdrop-blur-md rounded-xl flex items-center justify-center text-primary shadow-xl border border-white/20 hover:bg-white transition-colors mt-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">my_location</span>
+</button>
+</div>
+<!-- Mini Weather Widget -->
+<div class="absolute top-24 right-8 z-20">
+<div class="bg-surface-container-lowest/80 backdrop-blur-xl p-4 rounded-2xl shadow-2xl border border-white/20 flex flex-col gap-3 min-w-[200px]">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-amber-500" style="font-variation-settings: 'FILL' 1;">sunny</span>
+<span class="font-bold text-sm">Santorini</span>
+</div>
+<span class="text-xl font-headline font-extrabold">24°C</span>
+</div>
+<div class="flex gap-2">
+<div class="flex-1 bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-outline font-bold">WIND</p>
+<p class="text-xs font-bold">12km/h</p>
+</div>
+<div class="flex-1 bg-surface-container-low p-2 rounded-lg text-center">
+<p class="text-[10px] text-outline font-bold">UV</p>
+<p class="text-xs font-bold text-amber-600">High</p>
+</div>
+</div>
+<button class="w-full bg-primary/10 text-primary py-2 rounded-lg text-[10px] font-bold uppercase tracking-widest hover:bg-primary/20 transition-colors">
+                    Check Forecast
+                </button>
+</div>
+</div>
+</main>
+<!-- Footer Suppression Logic: Map is a high-focus screen, minimal shell remains. Footer is not rendered to maximize map canvas. -->
+</body></html>

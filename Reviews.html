@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Traveler Reviews - Voyager</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9ff",
+                    "on-primary-fixed": "#001c39",
+                    "surface-dim": "#d8dae1",
+                    "secondary-fixed": "#ebddff",
+                    "primary-container": "#2976c7",
+                    "on-primary-container": "#fdfcff",
+                    "surface-container": "#ecedf5",
+                    "secondary-container": "#a97efd",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#f8f9ff",
+                    "on-tertiary-container": "#fbfdff",
+                    "primary-fixed": "#d4e3ff",
+                    "outline-variant": "#c1c7d3",
+                    "surface-container-highest": "#e1e2e9",
+                    "primary": "#005da7",
+                    "on-secondary-container": "#3d0088",
+                    "outline": "#717783",
+                    "inverse-on-surface": "#eff0f8",
+                    "secondary-fixed-dim": "#d3bbff",
+                    "on-tertiary-fixed": "#001f29",
+                    "on-secondary-fixed": "#250059",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e6e8ef",
+                    "background": "#f8f9ff",
+                    "surface-tint": "#0060ac",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#414751",
+                    "tertiary-container": "#4a7b8f",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#2e3036",
+                    "tertiary-fixed-dim": "#9ccee4",
+                    "secondary": "#6f43c0",
+                    "primary-fixed-dim": "#a4c9ff",
+                    "on-surface": "#191c21",
+                    "on-secondary-fixed-variant": "#5727a6",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f2f3fb",
+                    "on-tertiary-fixed-variant": "#154d5f",
+                    "on-primary-fixed-variant": "#004883",
+                    "tertiary": "#2f6276",
+                    "surface-variant": "#e1e2e9",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#bbe9ff",
+                    "inverse-primary": "#a4c9ff",
+                    "on-background": "#191c21"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        }
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8f9ff; color: #191c21; }
+        .headline-font { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .stars-fill { font-variation-settings: 'FILL' 1; }
+        .glass-nav { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(20px); }
+        .hero-gradient { background: linear-gradient(135deg, #005da7 0%, #2976c7 100%); }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm">
+<div class="flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="flex items-center gap-3">
+  
+  <!-- 🖼️ Your Logo Image -->
+  <img 
+    src="logo.png" 
+    alt="Auralis Logo" 
+    class="h-10 w-10 object-contain rounded-lg"
+  />
+
+  <!-- Brand Name -->
+  <span class="text-2xl font-bold tracking-tighter text-blue-900 dark:text-blue-100 font-headline">
+    Auralis
+  </span>
+
+</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors headline-font text-sm uppercase tracking-widest" href="tourism.html">Destinations</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors headline-font text-sm uppercase tracking-widest" href="services.html">Services</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors headline-font text-sm uppercase tracking-widest" href="hidden_gems.html">Hidden Gems</a>
+<a class="text-blue-700 font-bold border-b-2 border-blue-600 headline-font text-sm uppercase tracking-widest" href="Reviews.html">Reviews</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors headline-font text-sm uppercase tracking-widest" href="food.html">Food</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors headline-font text-sm uppercase tracking-widest" href="maps.html">Map</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-slate-600">search</button>
+<button class="hero-gradient text-white px-6 py-2.5 rounded-full font-semibold text-sm active:scale-95 duration-150 transition-all">Plan My Trip</button>
+</div>
+</div>
+</nav>
+<main class="pt-32 pb-20 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-20 text-center md:text-left flex flex-col md:flex-row items-end justify-between gap-8">
+<div class="max-w-2xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-bold tracking-widest uppercase mb-6 headline-font">Voices of Exploration</span>
+<h1 class="text-5xl md:text-7xl font-extrabold headline-font text-on-surface tracking-tight leading-none mb-6">
+                    Traveler <span class="text-primary italic">Stories.</span>
+</h1>
+<p class="text-body-lg text-on-surface-variant leading-relaxed max-w-lg">
+                    Real memories from real explorers. Dive into the experiences that define The Ethereal Voyager community.
+                </p>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low p-6 rounded-xl">
+<div class="text-right">
+<div class="text-3xl font-bold headline-font text-primary">4.9/5</div>
+<div class="text-xs font-bold tracking-tighter opacity-60 uppercase">Average Rating</div>
+</div>
+<div class="h-12 w-px bg-outline-variant/30"></div>
+<div class="flex -space-x-3">
+<img class="w-12 h-12 rounded-full border-2 border-surface object-cover" data-alt="portrait of a smiling woman with sunset lighting in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYDyB3EpYXHxfWzREIPzjGR0BOl7tkMXkhaREjn8nOZzMCLIZILq51lOyh7I2RFT4U2b_zwAvdA7FV0sUNxxeU-0EAbubOnTBMzwcaQvRkuJeJUdlTN8OlZszwo1ok_vtSSOXTRF-7TtuOhpSRujSetUg_Na28QWoLD4aX-lg8TcnAQjaj7849dNeHNkaNypCtYcQEbsWyYNY9pnJ3xSRCo9H0ORZRsU3JdK5q6Vyv7H4B1xz0VVTeLi8Ey_1Z59kNCPnowKhKopU"/>
+<img class="w-12 h-12 rounded-full border-2 border-surface object-cover" data-alt="close-up of a man with adventurous beard and warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTS6HV4jLxlSvpceWszHecke1i9XVBcsVEbTVXZggBbB_dJHfoXS_6mFCoPx21zbJH9RknzcsQNqxFsxGwnRu8NKZLa9YDsU9sTouw_vqq4sRdLUu2f0EFS_s7QQOdhHttVT9ZFA4ATEJO5JUaTIgKgftcoIRJlH1Y7TjPsc6nEl1dZSNeURm8TRWvl9iSQ-ibYmwKRAGqvG41PVS93CnAPOSkGmxO8QKxVA8-vJy76LlkXaDyEts691kXxnAHFjC90jMXvn1RjQw"/>
+<img class="w-12 h-12 rounded-full border-2 border-surface object-cover" data-alt="vibrant portrait of a happy traveler in a tropical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQqeZFIv_4BZM9iVyVAGMjFMS3etK6IP6jkpopmdqgQyKtjvqnI-q1N7QjVNB_fIybRi3Fk1D7AVt1LdOZ3aOVcelEGWX2zuKLW2w7gR98yUUgIP_Qd9wqu_XAJwcEqEsh-dzlF1HjkdW0IoQqgnm42TJFO9jZCNF-jU_M8xyk73_uBoY_NI-lvhE5OclDXrGXZL_WQTUZClL250hxaEnjB76l_m03l99y2KDHUz3duzB043NMwDmCJO010ZTdXykysIIfNejVq6I"/>
+<div class="w-12 h-12 rounded-full border-2 border-surface bg-primary-container text-white flex items-center justify-center text-xs font-bold">+12k</div>
+</div>
+</div>
+</section>
+<!-- Video Testimonials Section -->
+<section class="mb-24">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-3xl font-bold headline-font">Atmospheric Journeys</h2>
+<button class="text-primary font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+                    View all videos <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Video Card 1 -->
+<div class="relative aspect-[9/16] rounded-xl overflow-hidden group cursor-pointer shadow-xl">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="vibrant video thumbnail showing the colorful streets of Amalfi coast at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZlg9yuWAGzHoeLstH3BGExHOH-6eQFq0FjYSFvyyYxqD5SqI22DNXrOhaPKSvCOAu8UNvDx0qPkcTqkqFNZMtlv0Ue9vS980EWWuDmyEUO8NfhXrbgtmkNYit_JOHFyGzmNm4-1fNOddFBtwk1cbipw_TetfyZsq-3L77Y1NNFk9yB70LmzS0NGNauHa7x_bHdyDtZzA90vu0QVRwXSCVaOf2P_W1wwpVZhrysLTzONY1hm9u8C-QOOtFOUnFAy9o7GVWQRo3oiA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center border border-white/30 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-white text-4xl stars-fill">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<p class="text-white font-bold headline-font text-lg mb-1">Amalfi Sunset Soul</p>
+<p class="text-white/70 text-sm">Elena Rodriguez</p>
+</div>
+</div>
+<!-- Video Card 2 -->
+<div class="relative aspect-[9/16] rounded-xl overflow-hidden group cursor-pointer shadow-xl md:mt-12">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="breathtaking aerial view of misty mountains in the morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-qWeM--PKYS1-JQ0B7tnVMouldeo-Vnsw-aMd3wrlV10yGT_pksuxhEud0oz1OUhoxlbC4Yn9iOVKBMYe6bu3Cg9EpV9NB1Q0c5b9eg4AprjTez48jHMO9JKLlemRGzSkKz7tltWAhd9_9Fsx2DzNYN4xNn4gsMutzcTt0s_Hh_To7G7XJQZYcP2U7gBsq4QuzuQvoKDCdUCLYgFwHBrvzsOzknPaBDliOccfAbFCw7bsLPZX9rDVfwtkCQdJ5UNOFS-VlIzFP9k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center border border-white/30 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-white text-4xl stars-fill">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<p class="text-white font-bold headline-font text-lg mb-1">High Peaks &amp; Silence</p>
+<p class="text-white/70 text-sm">Marco Van Heusen</p>
+</div>
+</div>
+<!-- Video Card 3 -->
+<div class="relative aspect-[9/16] rounded-xl overflow-hidden group cursor-pointer shadow-xl">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="night view of aurora borealis over a snowy cabin in the woods" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMr0HDle5K-izhgrr4nCD5DkNawrc_jZF8E9eq_XOZSOSofsU_M8-g9P2De1zzAkl6Ov9gynibYe5BgTiRF9zN5qKVxgY-9IihJE9J0iwLjCKsEt3tiGyIzF_MxGhhA-OZOHOdCcDCtIuv4VPxqxVw3tJL00oV-FNKJl99DzfysJ9diSHnBBx0F_3x85xRI8wEE-8Fb4uefPfixky4cm59o2t2lNdAhdz57lGsZBSxvMkJ5o6b2ZpWCUhd6vVM92Z4dh_Koeoz8c8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-16 h-16 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center border border-white/30 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-white text-4xl stars-fill">play_arrow</span>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6">
+<p class="text-white font-bold headline-font text-lg mb-1">Chasing the Lights</p>
+<p class="text-white/70 text-sm">Sarah Jenkins</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Story Wall (Masonry-ish Bento) -->
+<section class="mb-24">
+<h2 class="text-3xl font-bold headline-font mb-12">The Story Wall</h2>
+<div class="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+<!-- Review 1 -->
+<div class="break-inside-avoid bg-surface-container-lowest p-8 rounded-lg shadow-[0px_24px_48px_rgba(0,93,167,0.06)] border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-6">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="candid portrait of a young traveler looking thoughtful" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjcsz1X-d8kWfAW_TfHUj78gUwhxkKZurq5ASbOYhdbuomiKF7CSU0zRiOQ8YKYdGQFXBOL5kohiMFc45fIy_Het6ad4HuOgxJhVSxmYb_e1JDXhU288_-JOfI2eWpIVegAoczKSNQD8pdMGbQtoMgACslwz1wbFmZQd8QT6zYpzTKexQfFbsESNnNgxnym5i4xLi8DCAybg1bevPEMmeV1guioPCWX-ezI0ijODQLKpSiEih867WtGLW0OI_VuECykVnM-dY2kjM"/>
+<div>
+<div class="font-bold headline-font text-on-surface">Clara Thorne</div>
+<div class="flex items-center gap-1 text-xs text-primary font-bold tracking-wider uppercase">
+<span class="material-symbols-outlined text-[14px] stars-fill">verified</span>
+                                Verified Traveler
+                            </div>
+</div>
+</div>
+<div class="flex gap-0.5 text-secondary-container mb-4">
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-6 italic">"Voyager didn't just book a flight; they curated an emotional landscape. Every detail in Kyoto felt intentional, like the city was whispering only to me."</p>
+<img class="w-full rounded-lg h-48 object-cover" data-alt="a quiet street in Kyoto at night with lanterns glowing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgES1isgkUiCK1g4dtY5SXMWo1vML2A5WLnuSiOKNCTztb6vLZQpcIoS9d7o-X82i3Ui_K6bqZ0nqB84deUMhQxQ9Mwjs87MSfmCUaGI8xbpw2j3X73xq_txu68Dbp2bWyyOrVjZ5JHavKjQilnQJEqdlsG3kQtWCB_3-GBjlLo10HUCEd7iBGvS0D4Jgz6q2rZ-Vs_lTFJVDN-0_BR4XVei2-RYxtVeDFjk59n0ttj6V7wiDvUUMfn2Hh9AUvd0pLi3bBPOj2am4"/>
+</div>
+<!-- Review 2 -->
+<div class="break-inside-avoid bg-primary-container p-8 rounded-lg text-white">
+<div class="flex gap-0.5 text-white/40 mb-6">
+<span class="material-symbols-outlined text-sm stars-fill text-white">star</span>
+<span class="material-symbols-outlined text-sm stars-fill text-white">star</span>
+<span class="material-symbols-outlined text-sm stars-fill text-white">star</span>
+<span class="material-symbols-outlined text-sm stars-fill text-white">star</span>
+<span class="material-symbols-outlined text-sm stars-fill text-white">star</span>
+</div>
+<p class="text-xl headline-font font-bold mb-6">"Absolute magic. The hidden gems recommendations actually felt hidden. No crowds, just pure wonder."</p>
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center font-bold">JD</div>
+<div class="text-sm">
+<div class="font-bold">Julian Danes</div>
+<div class="opacity-70">Iceland Expedition</div>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="break-inside-avoid bg-surface-container-low p-8 rounded-lg border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-6">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="portrait of an older male traveler with glasses smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXjlks9T89craQfLjWDML3eMfcUWuAIcWYefOwY4WROb3hnmKU8YvjM75266BZ8GH7IVV3h7f4Ix1QQp1LGcoidbdwFi9aUGljRh6NVngiuGmXCSutIV6wn8UJWWo_-hdFmBpvhp-VlRXxCk35FnZcV1xJ_-TwBt0wTPq-0g82Eg3IhQMdWCI7MCMPj1r3QLEyahlTe1-qAUOR9RtLxu7yUn5jdeTGimcLhZN0dr9byrRxeEyZyJPwiKtgJIWJZAhE3BMEehaeo_o"/>
+<div>
+<div class="font-bold headline-font text-on-surface">Dr. Robert Chen</div>
+<div class="text-xs text-outline font-medium">Boutique Safari Traveler</div>
+</div>
+</div>
+<p class="text-on-surface-variant leading-relaxed">"The level of service is unparalleled. From the concierge to the local guides, Voyager creates a seamless transition between reality and dream."</p>
+</div>
+<!-- Review 4 -->
+<div class="break-inside-avoid bg-surface-container-lowest p-8 rounded-lg shadow-[0px_24px_48px_rgba(0,93,167,0.06)] border border-outline-variant/10">
+<img class="w-full rounded-lg h-64 object-cover mb-6" data-alt="colorful market scene in Morocco with vibrant spices and textiles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZu3k2FfTgCaojKjKaaVSjC5d6CZE5vYtkFcmVBiRBAiV_idT2Tn9WRg24_vB06U57eSsLbK8n1c-XYQRaMEA2CPFmN8hNmfI4HeJ-UQDThVepIOXvzxfU4414iy4uMQ6oOkcpDqEzWzrbLjIt9uN3hqYT8JYriSE142ifDC3WZMSgQ04b6WcLxcn_OYMIxVzOQqfNzhR78MH4rJy22Y1QjjhjNE4Ym1D9USOYL88ceHXOTgpieOXMUeu9bCNw9qJ-x-XZKVkwTU8"/>
+<div class="flex gap-0.5 text-secondary-container mb-4">
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+<span class="material-symbols-outlined text-sm stars-fill">star</span>
+</div>
+<p class="text-on-surface-variant leading-relaxed font-medium">"Morocco was a sensory explosion. Voyager's reviews from other travelers helped me find the best rooftop riad in Marrakech. Spot on!"</p>
+<div class="mt-6 flex items-center justify-between border-t border-outline-variant/10 pt-4">
+<div class="font-bold text-sm headline-font">Sofia K.</div>
+<div class="text-xs text-outline">Oct 2023</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Leave a Review Section -->
+<section class="max-w-4xl mx-auto bg-surface-container-high rounded-xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+<div class="md:w-1/2 p-12 hero-gradient text-white flex flex-col justify-between">
+<div>
+<h3 class="text-3xl font-extrabold headline-font mb-4">Share Your Horizon</h3>
+<p class="opacity-80 leading-relaxed mb-8">Inspire the next generation of voyagers. Your story is the map they've been looking for.</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full bg-white/20 backdrop-blur flex items-center justify-center text-[10px] font-bold">A</div>
+<div class="w-8 h-8 rounded-full bg-white/20 backdrop-blur flex items-center justify-center text-[10px] font-bold">B</div>
+<div class="w-8 h-8 rounded-full bg-white/20 backdrop-blur flex items-center justify-center text-[10px] font-bold">C</div>
+</div>
+<span class="text-xs font-medium">Join 5,000+ contributors</span>
+</div>
+</div>
+<div class="md:w-1/2 p-10 bg-white">
+<div class="mb-8">
+<label class="block text-xs font-bold uppercase tracking-widest text-outline mb-4 headline-font">Rate your journey</label>
+<div class="flex gap-2">
+<button class="material-symbols-outlined text-3xl text-secondary-container stars-fill">star</button>
+<button class="material-symbols-outlined text-3xl text-secondary-container stars-fill">star</button>
+<button class="material-symbols-outlined text-3xl text-secondary-container stars-fill">star</button>
+<button class="material-symbols-outlined text-3xl text-secondary-container stars-fill">star</button>
+<button class="material-symbols-outlined text-3xl text-outline-variant">star</button>
+</div>
+</div>
+<div class="space-y-6">
+<div>
+<input class="w-full bg-surface-container-highest border-none rounded-md px-6 py-4 focus:ring-2 focus:ring-primary/40 transition-all text-sm" placeholder="Where did you go?" type="text"/>
+</div>
+<div>
+<textarea class="w-full bg-surface-container-highest border-none rounded-md px-6 py-4 focus:ring-2 focus:ring-primary/40 transition-all text-sm" placeholder="Describe the atmosphere..." rows="4"></textarea>
+</div>
+<button class="w-full py-4 hero-gradient text-white font-bold rounded-md hover:shadow-lg transition-all active:scale-95">Publish Story</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-slate-50 dark:bg-slate-950">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<div class="text-xl font-bold text-blue-900 dark:text-blue-100 headline-font">Voyager</div>
+<p class="text-slate-500 text-sm max-w-xs text-center md:text-left">Curation for the curious. We believe travel is an editorial journey across the globe's finest horizons.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 font-medium hover:underline decoration-blue-500/30 transition-all" href="#">Privacy Policy</a>
+<a class="text-slate-500 font-medium hover:underline decoration-blue-500/30 transition-all" href="#">Terms of Service</a>
+<a class="text-slate-500 font-medium hover:underline decoration-blue-500/30 transition-all" href="#">Travel Insurance</a>
+<a class="text-slate-500 font-medium hover:underline decoration-blue-500/30 transition-all" href="#">Contact Us</a>
+<a class="text-slate-500 font-medium hover:underline decoration-blue-500/30 transition-all" href="#">Partner Program</a>
+</div>
+<div class="text-slate-500 text-sm text-center md:text-right">
+                © 2024 The Ethereal Voyager. Beyond the Horizon.
+            </div>
+</div>
+</footer>
+</body></html>

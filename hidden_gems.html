@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hidden Gems | Voyager</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9ff",
+                    "on-primary-fixed": "#001c39",
+                    "surface-dim": "#d8dae1",
+                    "secondary-fixed": "#ebddff",
+                    "primary-container": "#2976c7",
+                    "on-primary-container": "#fdfcff",
+                    "surface-container": "#ecedf5",
+                    "secondary-container": "#a97efd",
+                    "error-container": "#ffdad6",
+                    "surface-bright": "#f8f9ff",
+                    "on-tertiary-container": "#fbfdff",
+                    "primary-fixed": "#d4e3ff",
+                    "outline-variant": "#c1c7d3",
+                    "surface-container-highest": "#e1e2e9",
+                    "primary": "#005da7",
+                    "on-secondary-container": "#3d0088",
+                    "outline": "#717783",
+                    "inverse-on-surface": "#eff0f8",
+                    "secondary-fixed-dim": "#d3bbff",
+                    "on-tertiary-fixed": "#001f29",
+                    "on-secondary-fixed": "#250059",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#e6e8ef",
+                    "background": "#f8f9ff",
+                    "surface-tint": "#0060ac",
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-surface-variant": "#414751",
+                    "tertiary-container": "#4a7b8f",
+                    "on-error-container": "#93000a",
+                    "inverse-surface": "#2e3036",
+                    "tertiary-fixed-dim": "#9ccee4",
+                    "secondary": "#6f43c0",
+                    "primary-fixed-dim": "#a4c9ff",
+                    "on-surface": "#191c21",
+                    "on-secondary-fixed-variant": "#5727a6",
+                    "on-secondary": "#ffffff",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container-low": "#f2f3fb",
+                    "on-tertiary-fixed-variant": "#154d5f",
+                    "on-primary-fixed-variant": "#004883",
+                    "tertiary": "#2f6276",
+                    "surface-variant": "#e1e2e9",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#bbe9ff",
+                    "inverse-primary": "#a4c9ff",
+                    "on-background": "#191c21"
+            },
+            "borderRadius": {
+                    "DEFAULT": "1rem",
+                    "lg": "2rem",
+                    "xl": "3rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Plus Jakarta Sans"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .perspective-1000 { perspective: 1000px; }
+        .backface-hidden { backface-visibility: hidden; }
+        .glass-panel {
+            background: #EDF7BD;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 bg-white/70 backdrop-blur-xl shadow-sm flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="flex items-center gap-3">
+  
+  <!-- 🖼️ Your Logo Image -->
+  <img 
+    src="logo.png" 
+    alt="Auralis Logo" 
+    class="h-10 w-10 object-contain rounded-lg"
+  />
+
+  <!-- Brand Name -->
+  <span class="text-2xl font-bold tracking-tighter text-blue-900 dark:text-blue-100 font-headline">
+    Auralis
+  </span>
+
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[12px] uppercase tracking-widest" href="tourism.html">Destinations</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[12px] uppercase tracking-widest" href="services.html">Services</a>
+<a class="text-blue-700 font-bold border-b-2 border-blue-600 font-label text-[12px] uppercase tracking-widest" href="hidden_gems.html">Hidden Gems</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[12px] uppercase tracking-widest" href="Reviews.html">Reviews</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[12px] uppercase tracking-widest" href="food.html">Food</a>
+<a class="text-slate-600 font-medium hover:text-blue-500 transition-colors font-label text-[12px] uppercase tracking-widest" href="maps.html">Map</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer">search</span>
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-8 py-3 rounded-xl font-semibold hover:scale-95 transition-all duration-150">Plan My Trip</button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section: Editorial Immersion -->
+<section class="relative h-[921px] flex items-center px-8 md:px-24 overflow-hidden mb-32">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover rounded-br-[10rem]" data-alt="Cinematic wide shot of a misty emerald valley in the Faroe Islands with jagged dramatic cliffs and a tiny isolated lighthouse at sunrise" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL0CI7UauQwuMPWd5TUXUNmbbAr8zuY9x2k6oySWnzExFFYQlvG6LNtGABN57W51JVS0iIcz4SbI23YKtD3XD3RxotcQ2PbTdKXxLzxhPsclnsDzx8TBTLan0GYMUitxbLv65Oi4XwptvLrVDV2fI0L_8qZV6Se1UvOWM23QBCbB2B0nXUjLYtf4509_F4RSwtNZTCV9UaHVULQGThwdEsWcKJwcfhsIM8L1DDKpVPqU1C4G9Estb5yegGlNXIlFITUFUaiNBOIxQ"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-3xl">
+<p class="font-label text-primary tracking-[0.3em] font-bold mb-4">WHISPERS OF THE UNKNOWN</p>
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold text-on-primary-fixed tracking-tighter leading-[0.9]">
+                    Hidden <br/>Gems.
+                </h1>
+<p class="mt-8 text-xl text-on-surface-variant max-w-xl leading-relaxed">
+                    Beyond the mapped trails lies the soul of the Earth. Discover sanctuaries where time slows down and nature remains untouched by the many.
+                </p>
+<div class="mt-12 flex gap-4">
+<button class="bg-primary text-white p-5 rounded-full flex items-center justify-center hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">expand_more</span>
+</button>
+<span class="font-label self-center uppercase tracking-widest text-xs font-bold text-outline">Explore the secrets</span>
+</div>
+</div>
+</section>
+<!-- Gem of the Month Spotlight: Asymmetric Layout -->
+<section class="px-8 md:px-24 mb-40">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-7 relative group">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-secondary-fixed rounded-full blur-[80px] opacity-40"></div>
+<img class="w-full aspect-[4/5] md:aspect-video object-cover rounded-xl shadow-2xl transition-transform duration-700 group-hover:scale-[1.02]" data-alt="Breathtaking high-altitude lake mirroring snow-capped peaks in the Italian Dolomites at twilight with ethereal purple lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvyydfoQ-NylThMtIEhsRo6FBgLR3dKiuDRfSfPPKZwOXNscut5FljDLHgkV_p6IvJ85rGOZQgLr-6LMCevJ_R8s5PwNW1FoXfiLerHgLJ2ZQ944aXjC2VOYodO2pOzMyjliJDwemF82Kv8LFWJYjvMaFAoGXJngTdKhpvrAOM3G1GsIvuFUXabTQGOzp4ikWgnEtdaVVPzVpK_iieNJKuYdasN90WPBaHAa5Gq_1OLkSxZzZGX1zcLR1Pruw2nnZzcueWNL5W0No"/>
+<div class="absolute bottom-8 right-8 glass-panel p-8 rounded-lg shadow-xl max-w-sm">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label text-secondary font-bold text-xs tracking-widest uppercase">Gem of the Month</span>
+</div>
+<h3 class="font-headline text-3xl font-bold text-on-surface mb-2">Lago di Carezza</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">The Rainbow Lake, hidden within the Latemar forest. A crystalline mirror of the gods.</p>
+</div>
+</div>
+<div class="md:col-span-5 flex flex-col justify-center">
+<span class="text-primary font-bold font-label tracking-widest text-xs uppercase mb-4">Spotlight Discovery</span>
+<h2 class="font-headline text-5xl font-extrabold text-on-surface tracking-tight mb-8">The Emerald Mirror of the Dolomites</h2>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">visibility_off</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Off-Grid Privacy</h4>
+<p class="text-on-surface-variant text-sm">Accessed only via a secret passage known to local shepherds.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">schedule</span>
+</div>
+<div>
+<h4 class="font-bold text-on-surface">Golden Hour Only</h4>
+<p class="text-on-surface-variant text-sm">The light only hits the basin for 42 minutes each day.</p>
+</div>
+</div>
+</div>
+<button class="mt-12 w-fit bg-secondary-fixed text-on-secondary-fixed px-10 py-4 rounded-full font-bold hover:bg-secondary-container transition-colors">
+                        Reveal Location Details
+                    </button>
+</div>
+</div>
+</section>
+<!-- Secret Location Cards: Non-Standard Grid -->
+<section class="px-8 md:px-24 mb-40 bg-surface-container-low py-32 rounded-t-[5rem]">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-2xl">
+<h2 class="font-headline text-5xl font-extrabold text-on-surface tracking-tight mb-6">Archive of the Unseen</h2>
+<p class="text-on-surface-variant text-lg">Curated by our field agents, these locations are omitted from most maps. Hover to reveal the coordinate whispers.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-14 h-14 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white transition-all">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-14 h-14 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white transition-all">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-sm hover:shadow-2xl transition-all duration-500">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Interior of a glowing blue sea cave with ethereal sunlight reflecting through the crystal clear water" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3TsjMZdhrl_KbrpOFCrUFxDnR_9FxTsmee62AOQ_ThJMsc1xdkRi2oG43KUPPAIovLVjFbSNFN322dfrPzm5j-7AQl3obOwK-2kUXVN9GGSNLmZ5kkBhG9mCT7JcRFCeHJBtAemMgWSYci-nvSOZvbTNoKLHoAnLzjitMIQCZnBOCtkD27hUu--R4swFFGefvGXxSP2KnTGcJ_Z2IViD7JLWpxhC90DLY0TGMEqWws7_cLEJEhyiOf7ahzF2Q0e8FOPXqIp4EyVk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-primary-fixed/90 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity"></div>
+<div class="absolute inset-x-0 bottom-0 p-8 transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+<span class="text-primary-fixed font-bold text-[10px] tracking-widest uppercase block mb-2">Maritime Secret</span>
+<h3 class="font-headline text-2xl font-bold text-white mb-4">The Indigo Grotto</h3>
+<div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+<p class="text-primary-fixed/80 text-sm mb-6">Accessible only during the lowest neap tide. A sanctuary of silent blue luminescence.</p>
+<div class="flex items-center gap-2 text-white font-bold text-sm">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                                44.127° N, 9.711° E
+                            </div>
+</div>
+</div>
+</div>
+<!-- Card 2: Offset Layout -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-sm hover:shadow-2xl transition-all duration-500 md:mt-16">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="A hidden desert oasis with deep blue water surrounded by red sandstone cliffs in Jordan at golden hour" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9G0NWXrUCU9XpFWymjM_nLVr1B5H3-Otj7R5qRtwVfzPWQLR2SksQmmIGrPBGUV7sbuAkVs19KEcIn7nDkf-WQmsXkNmCWCD9I9DVYTkDtyzvrJHtu-WIx5p1zF-i04uS8Gt1La3MGY4W4NVx5dHVRtguzLb7bk7HDgBwDqOfmMMahVmyfC-wjgLqJ11LcUgh_pVU_veopH1NB9c1WYrq36qIhP0OHwK9iYd-3gZf5-gxd17kr-WG2At3NCSE7hmX9bV0QRlsMfc"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-primary-fixed/90 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity"></div>
+<div class="absolute inset-x-0 bottom-0 p-8 transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+<span class="text-primary-fixed font-bold text-[10px] tracking-widest uppercase block mb-2">Desert Mirage</span>
+<h3 class="font-headline text-2xl font-bold text-white mb-4">Wadi Al-Sira</h3>
+<div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+<p class="text-primary-fixed/80 text-sm mb-6">A perennial spring hidden between three shifting dunes. Total silence guaranteed.</p>
+<div class="flex items-center gap-2 text-white font-bold text-sm">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                                29.531° N, 35.424° E
+                            </div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl bg-surface-container shadow-sm hover:shadow-2xl transition-all duration-500">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" data-alt="Ancient stone ruins of a forgotten monastery overgrown with moss in a deep misty forest in Ireland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2whsOlCuxFEGO5ocG57ybqs3qkLHi7nuWZKkSyIE2v4rtYM2KPq9Qcl10Af9N_2sI_WXoyUZslHOlPtpaARBwAbAAl1fmcWWoA-AAT1sZFnif13xKAFm0ydtjB_QIk9SN9Bde7j0HWjvLoK-jQtm9de_FqE2_W5QKtE1cStxGbDOVyJaE0B5OOgmDq-jJhB8tap96UaXU0g99bMO3Ojb4fSZ13yssVv-StXv-x9fDUPU2s4RMxnU6v3ACoSYlX9h6H2DrmUAt8QY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-primary-fixed/90 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity"></div>
+<div class="absolute inset-x-0 bottom-0 p-8 transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+<span class="text-primary-fixed font-bold text-[10px] tracking-widest uppercase block mb-2">Relic Site</span>
+<h3 class="font-headline text-2xl font-bold text-white mb-4">Clonmacnoise Edge</h3>
+<div class="opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+<p class="text-primary-fixed/80 text-sm mb-6">The forgotten stone circle where the monks once watched the celestial alignment.</p>
+<div class="flex items-center gap-2 text-white font-bold text-sm">
+<span class="material-symbols-outlined text-sm">location_on</span>
+                                53.327° N, 7.986° W
+                            </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action: Floating Bento Grid -->
+<section class="px-8 md:px-24 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<div class="md:col-span-2 bg-primary rounded-xl p-12 text-white flex flex-col justify-between">
+<div>
+<h3 class="font-headline text-4xl font-bold mb-6">Become a Voyager Agent</h3>
+<p class="text-primary-fixed font-light text-lg max-w-sm">Gain access to the full repository of hidden coordinates and unlock the secret map layer.</p>
+</div>
+<div class="mt-12">
+<button class="bg-white text-primary px-8 py-4 rounded-full font-bold hover:bg-primary-fixed transition-colors">Join the Collective</button>
+</div>
+</div>
+<div class="bg-surface-container rounded-xl p-8 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-5xl text-primary mb-4">public</span>
+<h4 class="font-bold text-xl mb-2">124</h4>
+<p class="text-sm text-on-surface-variant">Active Hidden Locations</p>
+</div>
+<div class="bg-secondary-fixed rounded-xl p-8 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-5xl text-secondary mb-4">lock</span>
+<h4 class="font-bold text-xl mb-2">86%</h4>
+<p class="text-sm text-on-surface-variant">Exclusive to Voyager</p>
+</div>
+<div class="md:col-span-4 bg-surface-container-highest rounded-xl h-64 overflow-hidden relative">
+<div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&amp;fit=crop&amp;q=80&amp;w=2070')] bg-cover bg-center opacity-20 grayscale"></div>
+<div class="relative z-10 h-full flex flex-col items-center justify-center">
+<span class="font-label text-xs uppercase tracking-[0.5em] mb-4">Real-time coordinates</span>
+<div class="flex gap-4 items-center">
+<span class="w-3 h-3 bg-red-500 rounded-full animate-pulse"></span>
+<code class="text-2xl font-mono text-on-surface">51.5074° N, 0.1278° W</code>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full rounded-t-[3rem] mt-20 bg-slate-50 flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8">
+<div class="flex flex-col gap-4">
+<div class="text-xl font-bold text-blue-900">Voyager</div>
+<p class="text-slate-500 max-w-xs font-body text-sm leading-relaxed">© 2024 The Ethereal Voyager. Beyond the Horizon.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 hover:underline decoration-blue-500/30 transition-all ease-in-out font-body" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:underline decoration-blue-500/30 transition-all ease-in-out font-body" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:underline decoration-blue-500/30 transition-all ease-in-out font-body" href="#">Travel Insurance</a>
+<a class="text-slate-500 hover:underline decoration-blue-500/30 transition-all ease-in-out font-body" href="#">Contact Us</a>
+<a class="text-slate-500 hover:underline decoration-blue-500/30 transition-all ease-in-out font-body" href="#">Partner Program</a>
+</div>
+<div class="flex gap-4">
+<div class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-slate-500 hover:bg-primary hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm">share</span>
+</div>
+<div class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-slate-500 hover:bg-primary hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-sm">mail</span>
+</div>
+</div>
+</footer>
+</body></html>
